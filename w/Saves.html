@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tệp lưu (Saves) · Wiki Stardew Valley Việt hóa</title>
+<meta name="description" content="Wiki Stardew Valley bản tiếng Việt do cộng đồng AowVN dịch: vật phẩm, dân làng, câu cá, nông trại và mọi thứ về trò chơi.">
+<meta name="theme-color" content="#5a3b32">
+<link rel="icon" type="image/png" href="../assets/game/favicon.png?v=a05f865dd9">
+<link rel="apple-touch-icon" href="../assets/game/apple-touch-icon.png?v=a05f865dd9">
+<link rel="preload" href="../assets/fonts/StardewValley-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=a05f865dd9">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.json"}}]},"eagerness":"moderate"}]}</script>
+</head>
+<body class="k-article">
+<a class="skip" href="#main">Bỏ qua, tới nội dung</a>
+<header class="bar">
+  <a class="logo" href="../index.html"><img class="chk" src="../assets/game/chicken.png" width="32" height="32" alt=""><span>Stardew Wiki <em>Việt hóa</em></span></a>
+  <form class="search" action="../tim-kiem.html" role="search">
+    <input name="q" type="search" placeholder="Tìm trong wiki, gõ có dấu hoặc không dấu" aria-label="Tìm kiếm" autocomplete="off">
+    <button type="submit" aria-label="Tìm">Tìm</button>
+  </form>
+  <span class="upd" title="Lần cập nhật nội dung wiki gần nhất"><b>Cập nhật</b><time datetime="2026-12-17T11:51+07:00">11:51, 17/12/2026</time></span>
+  <nav class="nav" aria-label="Chính">
+    <a href="../tat-ca.html">Tất cả bài</a>
+    <a class="dl-btn" href="../tai-ve.html">Tải bản Việt hóa</a>
+  </nav>
+</header>
+<main id="main" class="wrap k-article">
+  <aside class="side"><nav class="toc" aria-label="Mục lục"><div class="toc-h"><b class="toc-t">Mục lục</b><button type="button" class="toc-tg" aria-expanded="true">ẩn</button></div><ol><li class="l2"><a href="#Định_dạng_tệp_lưu"><span class="tn">1</span><span class="tt">Định dạng tệp lưu</span></a></li><li class="l2"><a href="#Tìm_tệp_lưu"><span class="tn">2</span><span class="tt">Tìm tệp lưu</span></a><ol><li class="l3"><a href="#Cửa_sổ"><span class="tn">2.1</span><span class="tt">Cửa sổ</span></a></li><li class="l3"><a href="#Linux"><span class="tn">2.2</span><span class="tt">Linux</span></a></li><li class="l3"><a href="#Mac"><span class="tn">2.3</span><span class="tt">Mac</span></a></li><li class="l3"><a href="#Di_động_(Android)"><span class="tn">2.4</span><span class="tt">Di động (Android)</span></a></li><li class="l3"><a href="#Di_động_(iOS)"><span class="tn">2.5</span><span class="tt">Di động (iOS)</span></a></li><li class="l3"><a href="#PS_Vita"><span class="tn">2.6</span><span class="tt">PS Vita</span></a></li><li class="l3"><a href="#Nintendo_Switch"><span class="tn">2.7</span><span class="tt">Nintendo Switch</span></a></li></ol></li><li class="l2"><a href="#Chuyển_tệp_lưu"><span class="tn">3</span><span class="tt">Chuyển tệp lưu</span></a><ol><li class="l3"><a href="#Sao_lưu_hoặc_chuyển_giữa_hai_máy_tính"><span class="tn">3.1</span><span class="tt">Sao lưu hoặc chuyển giữa hai máy tính</span></a></li><li class="l3"><a href="#Android"><span class="tn">3.2</span><span class="tt">Android</span></a></li><li class="l3"><a href="#iOS"><span class="tn">3.3</span><span class="tt">iOS</span></a></li><li class="l3"><a href="#Từ_Chromebook_sang_iPhone"><span class="tn">3.4</span><span class="tt">Từ Chromebook sang iPhone</span></a></li><li class="l3"><a href="#PS_Vita_2"><span class="tn">3.5</span><span class="tt">PS Vita</span></a></li><li class="l3"><a href="#Nintendo_Switch_2"><span class="tn">3.6</span><span class="tt">Nintendo Switch</span></a></li></ol></li><li class="l2"><a href="#Khắc_phục_sự_cố"><span class="tn">4</span><span class="tt">Khắc phục sự cố</span></a><ol><li class="l3"><a href="#Tệp_lưu_bị_mất_hoặc_không_tải_được"><span class="tn">4.1</span><span class="tt">Tệp lưu bị mất hoặc không tải được</span></a></li><li class="l3"><a href="#Hoàn_tác_lần_lưu_gần_nhất"><span class="tn">4.2</span><span class="tt">Hoàn tác lần lưu gần nhất</span></a></li><li class="l3"><a href="#Khôi_phục_bản_sao_lưu_qua_SMAPI"><span class="tn">4.3</span><span class="tt">Khôi phục bản sao lưu qua SMAPI</span></a></li></ol></li><li class="l2"><a href="#Nâng_cao"><span class="tn">5</span><span class="tt">Nâng cao</span></a><ol><li class="l3"><a href="#Chỉnh_sửa_tệp_lưu"><span class="tn">5.1</span><span class="tt">Chỉnh sửa tệp lưu</span></a></li><li class="l3"><a href="#Nhân_bản_tệp_lưu"><span class="tn">5.2</span><span class="tt">Nhân bản tệp lưu</span></a></li><li class="l3"><a href="#Đổi_loại_nông_trại"><span class="tn">5.3</span><span class="tt">Đổi loại nông trại</span></a></li><li class="l3"><a href="#Xóa_NPC"><span class="tn">5.4</span><span class="tt">Xóa NPC</span></a></li></ol></li></ol></nav></aside>
+  <article class="content" data-pagefind-body>
+<h1 class="pg-title" data-pagefind-meta="title">Tệp lưu <small class="pg-en" lang="en">Saves</small></h1>
+<div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><dl><dd><i>Để biết thông tin về cách trò chơi lưu tiến trình trên thiết bị di động, hãy xem <a href="../w/Mobile_Saves.html">Tệp lưu trên di động</a>.</i></dd></dl>
+<p>Trò chơi <b>lưu</b> tiến trình khi <a href="../w/Day_Cycle.html">ngày trong game</a> kết thúc, <i>tức là</i> khi nông dân đi ngủ, ngất vì kiệt sức hoặc ngất lúc 2:00 sáng. Mọi tiến trình trong ngày sẽ bị mất nếu thoát trò chơi trước khi kết thúc ngày. Trong chế độ <a href="../w/Multiplayer.html">chơi nhiều người</a>, trò chơi chỉ lưu sau khi tất cả người chơi xác nhận xong các bảng tổng kết cuối ngày và thức dậy vào buổi sáng.
+</p><p>Tệp lưu được gắn thẻ phiên bản trò chơi lần cuối lưu tệp đó (<i>ví dụ:</i> <code>&lt;gameVersion&gt;1.6.15&lt;/gameVersion&gt;</code>). Phiên bản trò chơi cũ hơn không thể tải tệp lưu của phiên bản mới hơn, nhưng phiên bản <i>mới hơn</i> có thể tải tệp lưu cũ hơn. Một khi phiên bản mới lưu đè lên tệp lưu cũ (<i>ví dụ:</i> khi lưu lần đầu sau khi cập nhật trò chơi lên phiên bản mới), tệp lưu sẽ được gắn thẻ số phiên bản mới hơn.
+</p><p>Có thể chuyển tệp lưu sang dòng thiết bị khác (<i>ví dụ:</i> từ di động sang PC) miễn là phiên bản trò chơi trên thiết bị nhận không cũ hơn thẻ phiên bản của tệp lưu. Ví dụ: tệp lưu từ thiết bị di động chạy phiên bản 1.5 có thể chuyển sang và dùng trên PC chạy 1.6.15, nhưng tệp lưu PC phiên bản 1.6.15 sẽ không chạy được trên thiết bị di động phiên bản 1.5.
+</p>
+<h2 id="Định_dạng_tệp_lưu"><span id="Save_format"></span>Định dạng tệp lưu</h2>
+<p>Các tệp lưu được lưu dưới dạng tệp XML trên máy tính hoặc thiết bị di động. Chúng được lưu tách biệt khỏi thư mục cài đặt trò chơi, nên có thể yên tâm cài lại hoặc cập nhật trò chơi mà không mất dữ liệu. Trên PC, các bản cài đặt khác nhau của trò chơi dùng chung tệp lưu (<i>ví dụ:</i> nếu mua game trên cả GOG và Steam).
+</p><p>Mỗi lượt chơi lưu trong một thư mục có tên dạng <samp>JonSnow_123456789</samp>, bên trong có hai tệp chính: <samp>JonSnow_123456789</samp> và <samp>SaveGameInfo</samp>. Cần đủ cả hai tệp này để tải lượt chơi.
+</p>
+<h2 id="Tìm_tệp_lưu"><span id="Find_your_save_files"></span>Tìm tệp lưu</h2>
+<p>Lưu ý: trong chế độ chơi nhiều người, tệp lưu chỉ nằm trên máy tính của người chơi chủ phòng.
+</p>
+<h3 id="Cửa_sổ"><span id="Windows"></span>Cửa sổ</h3>
+<ol>
+<li>Nhấn <span style="display:inline-block; padding:0px 3px; border-radius:4px; border-style:outset; background:#FFFFFF; background: -webkit-linear-gradient(#FCFCFC, #E0E0E0); background: linear-gradient(#FCFCFC, #E0E0E0);">Cửa sổ</span> + <span style="display:inline-block; padding:0px 3px; border-radius:4px; border-style:outset; background:#FFFFFF; background: -webkit-linear-gradient(#FCFCFC, #E0E0E0); background: linear-gradient(#FCFCFC, #E0E0E0);">R</span> để mở hộp thoại 'Run'.</li>
+<li>Dán chính xác chuỗi sau: <pre>%appdata%\StardewValley\Saves</pre></li>
+<li>Nhấn 'OK' để mở thư mục.</li>
+</ol>
+<h3 id="Linux">Linux</h3>
+<p>Thư mục gốc chứa tệp lưu được xác định bởi biến môi trường XDG_CONFIG_HOME, mặc định là <samp>~/.config/</samp>
+</p>
+<ol><li>Từ <i>Files</i>, nhấn <i>Go » Enter Location</i>.</li>
+<li>Nhập chính xác chuỗi sau: <pre>~/.config/StardewValley/Saves</pre></li>
+<li>Nhấn Enter để mở thư mục. <br>Nếu đang dùng Steam bản flatpak, thư mục có thể nằm tại <code>~/.var/app/com.valvesoftware.Steam/.config/StardewValley/Saves</code>. <br>Nếu dùng Heroic launcher, có thể tìm thấy tệp lưu tại <code>~/.var/app/com.heroicgameslauncher.hgl/config/StardewValley/Saves/</code>. <br>Ngoài ra, tệp lưu cũng có thể nằm tại <code>~/.local/share/Steam/steamapps/compatdata/413150/pfx/drive_c/users/steamuser/AppData/Roaming/StardewValley/Saves</code></li></ol>
+<h3 id="Mac">Mac</h3>
+<ol><li>Từ <i>Finder</i>, nhấn <i>Go » Go to Folder</i>.</li>
+<li>Nhập chính xác chuỗi sau: <pre>~/.config/StardewValley/Saves</pre></li>
+<li>Nhấn Enter để mở thư mục.</li></ol>
+<h3 id="Di_động_(Android)"><span id="Mobile_(Android)"></span>Di động (Android)</h3>
+<ol><li>Mở ứng dụng quản lý tệp trên thiết bị. Nếu thiết bị không cài sẵn ứng dụng quản lý tệp, cần cài một ứng dụng cho phép duyệt bộ nhớ trong chứ không chỉ tìm kiếm tệp đơn lẻ.</li>
+<li>Chọn thư mục <samp>Android/data/com.chucklefish.stardewvalley/files/saves</samp> (phiên bản 1.5 trở lên) hoặc <samp>StardewValley</samp> (trước bản 1.5).</li>
+<li>Mỗi thư mục con bên trong có tên theo định dạng <samp>JonSnow_123456789</samp> là một ô lưu.</li></ol>
+<h3 id="Di_động_(iOS)"><span id="Mobile_(iOS)"></span>Di động (iOS)<span id="find-ios-saves"></span></h3>
+<dl><dd><ol><li>Mở ứng dụng Tệp.</li>
+<li>Trên iPhone, chạm nút <i>Browse</i> ở góc dưới bên phải màn hình. Trên iPad, chạm nút ở góc trên bên trái nếu cần để hiện thanh menu bên trái.</li>
+<li>Trong mục Locations, chạm <i>Trên iPhone/iPad của tôi</i>.</li>
+<li>Chọn thư mục <i>Stardew Valley</i>.</li>
+<li>Mỗi thư mục con bên trong có tên dạng <samp>JonSnow_123456789</samp> là một ô lưu.</li></ol></dd></dl>
+<dl><dt>Trên iOS 12 trở xuống:</dt></dl>
+<p>Thiết bị chạy iOS 12 trở xuống cần kết nối với máy tính Mac hoặc Windows để truy cập tệp lưu.
+</p>
+<dl><dd><ol><li>Trên Mac, mở Finder. Trên Windows, <a rel="noopener" class="external text" href="https://support.apple.com/en-us/HT210384" target="_blank">tải iTunes</a> và mở ứng dụng. (Nếu máy dùng macOS 10.14 trở xuống, hãy mở iTunes thay cho Finder.)</li>
+<li>Kết nối thiết bị iOS qua cáp USB.</li>
+<li>Trong Finder/iTunes, nhấn vào biểu tượng thiết bị trên thanh công cụ phía trên. (Nếu không thấy biểu tượng, thử rút ra và cắm lại cáp USB.) Trang thông tin thiết bị sẽ hiện ra.</li>
+<li>Nhấn <i>File Sharing</i> trong menu bên trái.</li>
+<li>Nhấn <i>Stardew Valley</i> trong danh sách ứng dụng hiện ra.</li>
+<li>Khung <i>Stardew Valley Documents</i> hiển thị các tệp lưu hiện có trên thiết bị iOS. (Chúng hiện dưới dạng thư mục, nhưng không thể mở trực tiếp vào bên trong thư mục.)</li></ol></dd></dl>
+<h3 id="PS_Vita">PS Vita</h3>
+<p>Lưu ý: Việc truy cập hệ thống tệp của Vita yêu cầu phần mềm hệ thống tùy chỉnh (CFW)
+</p>
+<ol><li>Điều hướng tới <code>ux0:/user/00/savedata/</code> trong Vita Shell.</li>
+<li>Chọn thư mục PCSE01235 rồi nhấn nút tam giác.</li>
+<li>Chọn "Open decrypted" ở đầu danh sách.</li></ol>
+<h3 id="Nintendo_Switch">Nintendo Switch</h3>
+<p>Lưu ý: Việc truy cập tệp lưu của Switch yêu cầu phần mềm hệ thống tùy chỉnh (CFW)
+</p>
+<ol><li>Tải và cài đặt <a rel="noopener" class="external text" href="https://github.com/J-D-K/JKSV/releases" target="_blank">JKSV</a></li>
+<li>Mở JKSV và điều hướng tới Stardew Valley.</li>
+<li>Chọn New và đặt tên bất kỳ.</li>
+<li>Trong công cụ truy cập thẻ SD của Hekate hoặc máy chủ FTP, sao chép tệp <code>sd:/JKSV/Stardew Valley/NameOfTheSaveYouSaved.zip</code>.</li></ol>
+<h2 id="Chuyển_tệp_lưu"><span id="Transfer_a_save"></span>Chuyển tệp lưu</h2>
+<h3 id="Sao_lưu_hoặc_chuyển_giữa_hai_máy_tính"><span id="Back_up_or_transfer_between_two_PCs"></span>Sao lưu hoặc chuyển giữa hai máy tính</h3>
+<ol><li><a href="#Find_your_save_files">Tìm các tệp lưu</a>.</li>
+<li>Nén toàn bộ thư mục có tên dạng <samp>JonSnow_123456789</samp> thành tệp zip.</li>
+<li>Chia sẻ hoặc sao lưu tệp zip đó.</li></ol>
+<h3 id="Android">Android</h3>
+<dl><dd><dl><dt>Từ Android sang PC</dt></dl></dd></dl>
+<dl><dd><dl><dd><ol><li><a rel="noopener" class="external text" href="https://support.google.com/android/answer/9064445" target="_blank">Kết nối thiết bị với PC</a>.</li>
+<li>Đi tới thư mục lưu trong bộ nhớ trong dùng chung của Android.</li></ol>
+<dl><dd><dl><dd><ul><li>Phiên bản 1.5 trở lên: <samp>Android/data/com.chucklefish.stardewvalley/files/Saves</samp></li>
+<li>Trước phiên bản 1.5: <samp>StardewValley</samp>.</li></ul></dd></dl></dd></dl>
+<ol><li>Sao chép toàn bộ thư mục lưu (thư mục có dạng <samp>JonSnow_123456789</samp>) vào <a href="#Find_your_save_files">thư mục lưu trên máy tính</a>.</li>
+<li>Xóa phần mở rộng tệp <code>.bin</code> khỏi tất cả các tệp trong thư mục vừa chuyển.</li></ol></dd></dl></dd></dl>
+<dl><dd><dl><dt>Từ PC sang Android</dt></dl></dd></dl>
+<dl><dd><dl><dd><ol><li>Nếu đang dùng mod, hãy gỡ bỏ mọi nội dung tùy chỉnh trước khi chuyển sang di động.</li>
+<li><a href="#Find_your_save_files">Tìm thư mục lưu trên máy tính</a>.</li>
+<li><a rel="noopener" class="external text" href="https://support.google.com/android/answer/9064445" target="_blank">Kết nối thiết bị với PC</a>.</li>
+<li>Đi tới thư mục lưu trong bộ nhớ trong dùng chung của Android.</li></ol>
+<dl><dd><dl><dd><ul><li>Phiên bản 1.5 trở lên: <samp>Android/data/com.chucklefish.stardewvalley/files/Saves</samp></li>
+<li>Trước phiên bản 1.5: <samp>StardewValley</samp>.</li></ul></dd></dl></dd></dl>
+<ol><li><ul><li>Thư mục này sẽ chưa xuất hiện nếu chưa từng tạo lượt lưu nào trên Android.</li></ul></li>
+<li>Sao chép toàn bộ thư mục lưu (thư mục có dạng <samp>JonSnow_123456789</samp>) vào thư mục saves trên thiết bị.</li>
+<li>Nếu dùng adb để đẩy tệp lưu vào điện thoại, hãy nhớ cấp quyền đọc/ghi để trò chơi không bị văng khi lưu vào cuối ngày.</li></ol></dd></dl></dd></dl>
+<h3 id="iOS">iOS</h3>
+<p>Lưu ý: Trên macOS 10.15 trở lên, tính năng này của iTunes đã được chuyển sang Finder.
+</p>
+<dl><dd><dl><dt>Từ iOS sang PC</dt></dl></dd></dl>
+<dl><dd><dl><dd><ol><li><a href="#find-ios-saves">Tìm tệp lưu trong iTunes</a>.</li>
+<li>Chọn thư mục lưu trong iTunes và nhấn nút 'Save'.</li>
+<li>Thao tác này sẽ lưu một thư mục chứa hai tệp (cần đủ cả hai tệp để lượt lưu hoạt động).</li>
+<li>Sao chép toàn bộ thư mục vào <a href="#Find_your_save_files">vị trí lưu trên máy tính</a>.</li></ol></dd></dl></dd></dl>
+<dl><dd><dl><dt>Từ PC sang iOS</dt></dl></dd></dl>
+<dl><dd><dl><dd><ol><li>Nếu đang dùng mod, hãy gỡ bỏ mọi nội dung tùy chỉnh trước khi chuyển sang di động.</li>
+<li><a href="#Find_your_save_files">Tìm thư mục lưu trên máy tính</a>.</li>
+<li><a href="#find-ios-saves">Tìm tệp lưu iOS trong iTunes</a>.</li>
+<li>Sao chép toàn bộ thư mục lưu (thư mục có dạng <samp>JonSnow_123456789</samp>) vào khung 'Stardew Valley Documents' trong iTunes.<br><i>Lưu ý: mỗi lượt lưu là một thư mục riêng. Cần kéo từng thư mục đó vào iTunes sao cho các thư mục lưu riêng lẻ đều nằm ở thư mục 'gốc' của khung 'Stardew Valley Documents'; không thể kéo thư mục tổng chứa tất cả các lượt lưu vào iTunes.</i></li>
+<li>Nhấn nút 'Sync' trong iTunes để đồng bộ thiết bị iOS với máy tính. Lượt lưu giờ sẽ xuất hiện trong menu Tải trò chơi trên thiết bị.</li></ol></dd></dl></dd></dl>
+<h3 id="Từ_Chromebook_sang_iPhone"><span id="Chromebook_to_iPhone"></span>Từ Chromebook sang iPhone</h3>
+<p>Cần có ứng dụng Dropbox và Files trên iOS cùng File Manager+ trên Chromebook
+</p>
+<dl><dd><dl><dd><ol><li>Mở File Manager+ rồi vào Cloud, thêm vị trí mới, chọn Dropbox và đăng nhập</li>
+<li>Quay về Home trên File Manager+ và đi tới Main Storage -&gt; Android -&gt; data -&gt; com.chucklefish.stardewvalley -&gt; files -&gt; Saves. Thư mục lưu có định dạng JonSnow_123456789</li>
+<li>Nhấp chuột phải vào thư mục và chọn Move, quay về Home rồi vào Cloud, mở Dropbox và đặt thư mục vào đó.</li>
+<li>Đăng nhập vào Dropbox trên điện thoại rồi chọn kết nối và làm theo hướng dẫn trên ứng dụng.</li>
+<li>Sau khi kết nối, các tệp trong Dropbox sẽ hiện ra; chạm biểu tượng … (dấu ba chấm), chọn lưu về thiết bị rồi chọn Save to Files để đặt vào một thư mục trống, lưu toàn bộ tệp vào thư mục đó.</li>
+<li>Mở ứng dụng Files, tìm tới thư mục vừa lưu toàn bộ tệp, nhấn giữ vào đó rồi chạm Move, sau đó đi tới Browse -&gt; On my iPhone -&gt; Stardew Valley và đặt tệp vào đó.</li>
+<li>Sau đó mở Stardew Valley và lượt lưu sẽ xuất hiện.</li></ol></dd></dl></dd></dl>
+<h3 id="PS_Vita_2">PS Vita</h3>
+<p>Lưu ý: Quá trình phát triển phiên bản Vita của trò chơi <a href="../w/Console_Version_History.html">đã bị ngừng lại</a>, khiến phiên bản Vita cuối cùng chỉ tương đương <a href="../w/Version_History.html">PC version 1.2.33 (2017)</a>. Do đó, có thể chuyển tệp lưu từ Vita sang PC/di động, nhưng tệp lưu PC/di động phiên bản mới không tương thích với Vita.
+</p>
+<dl><dd><dl><dt>Từ Vita sang PC/Android</dt></dl></dd></dl>
+<dl><dd><dl><dd><ol><li>Điều hướng tới <a href="#Find_your_save_files"> thư mục lưu của Vita</a></li>
+<li>Nhấn nút tam giác trên thư mục lưu (thư mục có dạng <samp>JonSnow_123456789</samp>) và chọn Copy.</li>
+<li>Điều hướng tới <code>ux0:/data/</code>.</li>
+<li>Nhấn nút tam giác và chọn Paste.</li>
+<li>Chuyển thư mục lưu sang <a href="#Find_your_save_files">thư mục lưu trên PC/thiết bị Android</a> qua FTP hoặc USB bằng Vita Shell.</li></ol></dd></dl></dd></dl>
+<dl><dd><dl><dt>Từ PC/Android sang Vita</dt></dl></dd></dl>
+<dl><dd><dl><dd><ol><li>Nếu đang dùng mod, hãy gỡ bỏ mọi nội dung tùy chỉnh trước khi chuyển sang Vita.</li>
+<li>Tìm thư mục lưu <a href="#Find_your_save_files">trên PC/thiết bị Android</a> (thư mục có dạng <samp>JonSnow_123456789</samp>).</li>
+<li>Chuyển thư mục lưu vào <code>ux0:/data/</code> qua FTP hoặc USB bằng Vita Shell.
+<ul><li><b>Android</b>: Xóa phần mở rộng tệp <code>.bin</code> khỏi tất cả các tệp trong thư mục vừa chuyển bằng cách nhấn nút tam giác và chọn Rename.</li></ul></li>
+<li>Nhấn nút tam giác trên thư mục lưu và chọn Copy.</li>
+<li>Điều hướng tới <a href="#Find_your_save_files"> thư mục lưu của Vita</a></li>
+<li>Nhấn nút tam giác và chọn Paste.</li></ol></dd></dl></dd></dl>
+<h3 id="Nintendo_Switch_2">Nintendo Switch</h3>
+<p>Lưu ý: Việc truy cập tệp lưu của Switch yêu cầu phần mềm hệ thống tùy chỉnh (CFW)
+</p>
+<dl><dd><dl><dt>Từ Switch sang PC/Android</dt></dl></dd></dl>
+<dl><dd><dl><dd><ol><li>Mở <a rel="noopener" class="external text" href="https://github.com/J-D-K/JKSV" target="_blank">JKSV</a> và điều hướng tới Stardew Valley.</li>
+<li>Chọn New và đặt tên bất kỳ.</li>
+<li>Trong công cụ truy cập thẻ SD của Hekate hoặc máy chủ FTP, sao chép tệp <code>sd:/JKSV/Stardew Valley/NameOfTheSaveYouSaved.zip</code>.</li></ol></dd></dl></dd></dl>
+<dl><dd><dl><dt>Từ PC/Android sang Switch</dt></dl></dd></dl>
+<dl><dd><dl><dd><ol><li>Đặt thư mục lưu của PC/Android vào một tệp zip tại <code>sd:/JKSV/Stardew Valley/</code>.</li>
+<li>Mở <a rel="noopener" class="external text" href="https://github.com/J-D-K/JKSV" target="_blank">JKSV</a> và điều hướng tới Stardew Valley.</li>
+<li>Nên tạo bản sao lưu (như hướng dẫn trên) trước khi thực hiện bước tiếp theo.</li>
+<li>Nhấn Y trên bản lưu vừa sao chép rồi giữ nút A.</li></ol></dd></dl></dd></dl>
+<p><br>
+</p>
+<h2 id="Khắc_phục_sự_cố"><span id="Troubleshooting"></span>Khắc phục sự cố</h2>
+<h3 id="Tệp_lưu_bị_mất_hoặc_không_tải_được"><span id="Save_disappeared_or_doesn't_load"></span>Tệp lưu bị mất hoặc không tải được</h3>
+<p>Dưới đây là cách khôi phục tệp lưu trong hầu hết các trường hợp. (Lưu ý rằng lỗi tệp lưu hầu như luôn bắt nguồn từ chính trò chơi chứ không phải từ mod.)
+</p>
+<ol><li><a href="#Find_your_save_files">Tìm các tệp lưu</a>.</li>
+<li>Khôi phục các tệp:
+<ul><li>Nếu các tệp vẫn còn, dưới đây là một số cách khắc phục phổ biến (thử từng cách một):
+<ol><li>Nếu một số tệp có chuỗi <code>_STARDEWVALLEYSAVETMP</code> trong tên, hãy xóa phần đó khỏi tên tệp rồi tải lại trò chơi. Có thể cần tắt đồng bộ lưu đám mây Steam cho SDV trước, vì tính năng này có thể tự động đổi lại tên tệp mỗi khi tải lại. Để tắt, vào Stardew Valley trong thư viện Steam, nhấn biểu tượng bánh răng, chọn Properties và bỏ chọn tùy chọn đồng bộ lưu đám mây.</li>
+<li>Nếu vừa đổi tên hoặc tạo mới thư mục (<i>ví dụ:</i> để khôi phục bản sao lưu), hãy đảm bảo tên thư mục khớp <b>chính xác</b> với tên tệp có dạng <samp>FarmName_0123456789</samp>.</li>
+<li>Thử <a href="#Undo_the_last_save">hoàn tác lần lưu gần nhất</a>.</li>
+<li>Nếu đang chơi trên PC, hãy đảm bảo các tệp lưu không có phần mở rộng như <code>.bin</code>. Nếu đang chơi trên Android, có thể cần thêm phần mở rộng tệp <code>.bin</code>.</li>
+<li>Tệp lưu có cài mod có thể không tải được trên bản gốc, tùy thuộc vào các mod đã dùng. Nếu trước đây chơi có mod nhưng nay muốn mở trên bản gốc, hãy thử cài lại SMAPI và chơi qua một ngày; SMAPI sẽ tự động dọn sạch mọi nội dung tùy chỉnh khỏi tệp lưu. Lưu ý rằng nếu vẫn còn vật phẩm tùy chỉnh trong túi đồ, chúng sẽ biến thành vật phẩm lỗi trống và có thể gây sự cố.</li></ol></li>
+<li>Nếu các tệp bị mất nhưng đã cài SMAPI, hãy xem mục <a href="#Restore_a_backup_by_SMAPI"><i>khôi phục bản sao lưu bằng SMAPI</i></a>.</li>
+<li>Nếu các tệp vẫn còn nhưng tiến trình chơi mới hơn bị mất, có thể Steam Cloud Sync / GOG Galaxy / dịch vụ tương đương trên di động đã tự động ghi đè tệp lưu bằng phiên bản cũ trên đám mây. Cách khắc phục:
+<ol><li>Khởi chạy trò chơi. (Chưa tải tệp lưu vội.)</li>
+<li>Trong khi trò chơi vẫn đang chạy, xóa thư mục lưu hiện tại và chép bản sao lưu vào lại.</li>
+<li>Tải tệp lưu.</li>
+<li>Dịch vụ sao lưu đám mây sẽ phát hiện tệp lưu thay đổi khi trò chơi đang chạy, nên sẽ ghi nhận đó là phiên bản mới để đồng bộ.</li></ol></li></ul></li>
+<li>Nếu các cách trên không hiệu quả, hãy <a rel="noopener" class="external text" href="https://www.stardewvalley.net/missing-corrupt-save-file-troubleshooting-guide/" target="_blank">xem hướng dẫn này</a> hoặc nhờ trợ giúp; cộng đồng có thể hỗ trợ khôi phục tệp lưu cho anh/chị.</li></ol>
+<p>Lưu ý: không để thư mục sao lưu bên trong thư mục saves vì trò chơi sẽ cố tải chúng. Hãy chuyển các thư mục sao lưu sang nơi khác hoặc xóa đi.
+</p>
+<h3 id="Hoàn_tác_lần_lưu_gần_nhất"><span id="Undo_the_last_save"></span>Hoàn tác lần lưu gần nhất</h3>
+<p>Nếu có sự cố xảy ra, có thể hoàn tác lần lưu gần nhất.
+</p><p>Đối với tệp lưu trên Linux/Mac/Windows/Android:
+</p>
+<dl><dd><ol><li><a href="#Find_your_save_files">Tìm các tệp lưu</a>.<br><small>Sẽ thấy hai tệp có hậu tố <samp>_old</samp> trong tên; nếu không thấy, hãy nhờ trợ giúp thay vì tiếp tục!</small></li>
+<li>Sao lưu thư mục lưu để đề phòng.</li>
+<li>Xóa tệp <samp>SaveGameInfo</samp> và tệp có dạng <samp>FarmName_123456789</samp>.</li>
+<li>Xóa hậu tố <samp>_old</samp> khỏi <samp>SaveGameInfo_old</samp> và tệp có dạng <samp>FarmName_123456789_old</samp>.</li></ol></dd></dl>
+<p>Đối với tệp lưu trên iOS:
+</p>
+<dl><dd><ol><li><a href="#Find_your_save_files">Tìm các tệp lưu</a>.<br><small>Sẽ thấy một tệp có hậu tố <samp>_SVBAK</samp> trong tên; nếu không thấy, hãy nhờ trợ giúp thay vì tiếp tục!</small></li>
+<li>Sao lưu thư mục lưu để đề phòng.</li>
+<li>Xóa các tệp có dạng <samp>YourName_123456789</samp> và <samp>YourName_123456789_SVEMERG</samp>.</li>
+<li>Xóa hậu tố <samp>_SVBAK</samp> khỏi tệp có dạng <samp>YourName_123456789_SVBAK</samp>.</li></ol></dd></dl>
+<h3 id="Khôi_phục_bản_sao_lưu_qua_SMAPI"><span id="Restore_a_backup_by_SMAPI"></span>Khôi phục bản sao lưu qua SMAPI</h3>
+<p>Nếu sử dụng công cụ hỗ trợ mod <a rel="noopener" class="external text" href="https://smapi.io" target="_blank">SMAPI</a>, mod <samp>SaveBackup</samp> đi kèm sẽ tự động giữ tối đa 10 bản sao lưu hằng ngày cho các tệp lưu. Ngay cả khi tệp lưu gốc bị xóa hoàn toàn hoặc hỏng, vẫn có thể khôi phục từ bản sao lưu của SMAPI.
+</p><p>Để khôi phục bản sao lưu:
+</p>
+<ol><li>Tìm thư mục trò chơi.</li>
+<li>Mở thư mục con <samp>save-backups</samp>.</li>
+<li>Giải nén (unzip hoặc 'extract') bản sao lưu mới nhất có chứa lượt lưu cần khôi phục.</li>
+<li>Sao chép thư mục lưu trở lại vào <a href="#Find_your_save_files">your <samp>Tệp lưu</samp> folder</a>.</li></ol>
+<h2 id="Nâng_cao"><span id="Advanced"></span>Nâng cao</h2>
+<h3 id="Chỉnh_sửa_tệp_lưu"><span id="Edit_a_save"></span>Chỉnh sửa tệp lưu</h3>
+<figure class="mw-default-size" typeof="mw:Error mw:File/Thumb"><img data-img="3/38/Editing_a_save_in_Sublime_Text.png" alt="" title="Editing a save in Sublime Text" loading="lazy" decoding="async" class="spr" width="180"><figcaption>Một tệp lưu mở trong Sublime Text với XML đã định dạng.</figcaption></figure>
+<p>Có thể chỉnh sửa tệp lưu để khắc phục một số lỗi phổ biến hoặc thay đổi các lựa chọn trước đó. <b>Việc này có thể làm hỏng vĩnh viễn tệp lưu nếu thao tác sai; đừng quên <a href="#Back_up_or_transfer_between_two_PCs">sao lưu trước</a>.</b> Cũng nên tránh dùng các công cụ chỉnh sửa tệp lưu tự động vì chúng thường gây hỏng tệp lưu.
+</p>
+<ol><li>Cài đặt <a rel="noopener" class="external text" href="https://www.sublimetext.com/" target="_blank">Sublime Text</a> cho Linux, Mac hoặc Windows. (Nếu đã có trình soạn thảo văn bản khác hỗ trợ định dạng XML thì có thể dùng thay thế.)</li>
+<li>Cài đặt tiện ích <a rel="noopener" class="external text" href="https://packagecontrol.io/installation" target="_blank">Package Control cho Sublime Text</a>.</li>
+<li>Dùng tiện ích Package Control để cài hai plugin <i>Indent XML</i> và <i>XPath</i> (xem <a rel="noopener" class="external text" href="https://packagecontrol.io/docs/usage" target="_blank">hướng dẫn thêm plugin</a>).</li>
+<li>Tạo một bản sao lưu cho <a href="#Find_your_save_files">tệp lưu</a> phòng trường hợp xảy ra sự cố.</li>
+<li>Mở <a href="#Find_your_save_files">tệp lưu</a> (tệp có dạng <samp>Name_0123456789</samp>) bằng Sublime Text.</li>
+<li>Nhấn Selection &gt; Format &gt; Indent XML.</li>
+<li>Thực hiện các thay đổi mong muốn rồi lưu lại. (Xem các mục bên dưới, <a rel="noopener" class="external text" href="https://www.reddit.com/r/StardewValley/comments/8i5z1j/guide_how_to_change_hosts_of_a_multiplayer_save/" target="_blank">hướng dẫn đổi chủ phòng cho tệp lưu co-op</a> và <a rel="noopener" class="external text" href="http://community.playstarbound.com/threads/save-file-editing-guide-for-solving-some-common-issues.110762/" target="_blank">hướng dẫn thực hiện các chỉnh sửa khác</a>.)</li></ol>
+<p><b>Mẹo:</b>
+</p>
+<ul>
+<li>Nhấp vào một phần tử rồi nhấn <samp>CTRL</samp> + <samp>SHIFT</samp> + <samp>[</samp> để thu gọn toàn bộ khối chứa nó. Cách này hữu ích khi muốn bỏ qua một trường dữ liệu dài. Ví dụ, với đoạn mã sau trong tệp lưu:
+<div class="mw-highlight mw-highlight-lang-xml mw-content-ltr" dir="ltr"><pre><span></span><span class="nt">&lt;ArrayOfInt&gt;</span>
+<span class="w">    </span><span class="nt">&lt;int&gt;</span>1981<span class="nt">&lt;/int&gt;</span>
+<span class="w">    </span><span class="nt">&lt;int&gt;</span>0<span class="nt">&lt;/int&gt;</span>
+<span class="w">    </span><span class="nt">&lt;int&gt;</span>0<span class="nt">&lt;/int&gt;</span>
+<span class="w">    </span><span class="nt">&lt;int&gt;</span>0<span class="nt">&lt;/int&gt;</span>
+<span class="w">    </span><span class="nt">&lt;int&gt;</span>0<span class="nt">&lt;/int&gt;</span>
+<span class="w">    </span><span class="nt">&lt;int&gt;</span>0<span class="nt">&lt;/int&gt;</span>
+<span class="nt">&lt;/ArrayOfInt&gt;</span>
+</pre></div>
+<p>Nhấp vào một trong các trường <samp>&lt;int&gt;</samp> và nhấn tổ hợp phím trên, đoạn mã sẽ thu gọn thành:
+</p>
+<div class="mw-highlight mw-highlight-lang-xml mw-content-ltr" dir="ltr"><pre><span></span><span class="nt">&lt;ArrayOfInt&gt;</span><span class="w"> </span>[…]
+<span class="nt">&lt;/ArrayOfInt&gt;</span>
+</pre></div>
+</li>
+<li>Nhấp vào bất kỳ phần tử nào rồi nhìn thanh trạng thái để xem đường dẫn vị trí hiện tại trong cấu trúc tệp lưu (chẳng hạn <samp>/SaveGame/player/friendships/item[32]</samp>).</li>
+</ul>
+<h3 id="Nhân_bản_tệp_lưu"><span id="Duplicate_a_save"></span>Nhân bản tệp lưu</h3>
+<p>Có thể nhân bản một tệp lưu để thử nghiệm hoặc khám phá các lựa chọn khác nhau mà không cần chơi lại từ đầu.
+</p>
+<ol><li><a href="#Find_your_save_files">Tìm các tệp lưu</a>.</li>
+<li>Tạo thư mục lưu mới:
+<ol><li>Nhân bản thư mục lưu mục tiêu.</li>
+<li>Đổi tên thư mục mới:
+<ul><li>đổi tên sao cho dễ nhận biết trong trò chơi;</li>
+<li>đổi dãy số ở cuối thành một số bất kỳ chưa trùng với tệp lưu nào khác.</li></ul></li>
+<li>Mở thư mục mới để thực hiện các bước tiếp theo.</li></ol></li>
+<li>Chuẩn bị các tệp mới:
+<ol><li>Xóa (hoặc áp dụng các bước bên dưới nếu muốn giữ cả bản dự phòng) mọi tệp có tên kết thúc bằng <samp>_old</samp> hoặc <samp>.back.*</samp>.</li>
+<li>Đổi tên tệp có dạng <samp>Name_0123456789</samp> sao cho khớp với tên thư mục mới.</li></ol></li>
+<li>Chỉnh sửa siêu dữ liệu của tệp lưu:
+<ol><li>Mở tệp <samp>SaveGameInfo</samp> bằng trình soạn thảo văn bản như Notepad.</li>
+<li>Tìm thẻ <code>&lt;name&gt;</code> ở dòng đầu tiên. Tên nông dân nằm ngay sau đó; hãy đổi thành tên mới.</li>
+<li>Tìm vị trí xuất hiện thứ 2 của tên nông dân (nhấn ctrl+f để tìm) và đổi thành tên mới.</li></ol></li>
+<li>Chỉnh sửa tệp lưu:
+<ol><li>Mở tệp có dạng <samp>Name_0123456789</samp> bằng trình soạn thảo văn bản như Notepad.</li>
+<li>Tìm thẻ <code>&lt;name&gt;</code> ở dòng đầu tiên. Tên nông dân nằm ngay sau đó; hãy đổi thành tên mới.</li>
+<li>Tìm vị trí xuất hiện thứ 2 của tên nông dân (nhấn ctrl+f để tìm) và đổi thành tên mới.</li>
+<li>Tìm ID lưu cũ (<code>&lt;uniqueIDForThisGame&gt;</code>, dãy số trong tên tệp cũ) và đổi thành dãy số mới.</li></ol></li></ol>
+<p>Hoàn tất! Khởi chạy trò chơi và kiểm tra menu tải trò chơi; cả hai bản lưu sẽ cùng hiển thị.
+</p>
+<h3 id="Đổi_loại_nông_trại"><span id="Change_farm_type"></span>Đổi loại nông trại</h3>
+<dl>
+<dt>Nếu đang dùng SMAPI (mod):</dt>
+<dd><p>Có thể đổi <a href="../w/Farm_Maps.html">loại nông trại</a> bằng cách tải tệp lưu trong game rồi nhập <code>set_farm_type FARM_ID_HERE</code> vào cửa sổ dòng lệnh SMAPI. (Có thể nhập <code>set_farm_type list</code> để xem danh sách ID các loại nông trại.)
+
+</p><p>Thao tác này sẽ đổi bản đồ nông trại, nhưng mọi vật thể đã đặt trên nông trại vẫn giữ nguyên vị trí cũ, có thể dẫn đến việc một số vật nằm ở vị trí không hợp lệ như cây mọc giữa hồ. Có thể cài <a rel="noopener" class="external text" href="https://www.nexusmods.com/stardewvalley/mods/3900" target="_blank">Noclip Mode</a> để tiếp cận các vật ngoài vùng di chuyển, hoặc chạy một trong các lệnh console sau:</p>
+<div class="tbl-wrap cards"><table class="wikitable">
+
+<tbody><tr>
+<th>Lệnh
+</th>
+<th>Tác dụng
+</th></tr>
+<tr>
+<td data-label="Lệnh"><code>world_clear farm debris</code>
+</td>
+<td data-label="Tác dụng">xóa đá, cành cây, cỏ dại và cây trồng đã héo.
+</td></tr>
+<tr>
+<td data-label="Lệnh"><code>world_clear farm trees</code>
+</td>
+<td data-label="Tác dụng">xóa cây không ra quả.
+</td></tr>
+<tr>
+<td data-label="Lệnh"><code>world_clear farm fruit-trees</code>
+</td>
+<td data-label="Tác dụng">xóa cây ăn quả.
+</td></tr>
+<tr>
+<td data-label="Lệnh"><code>world_clear farm grass</code>
+</td>
+<td data-label="Tác dụng">xóa cỏ cao.
+</td></tr>
+<tr>
+<td data-label="Lệnh"><code>world_clear farm everything</code>
+</td>
+<td data-label="Tác dụng">xóa <i>mọi thứ</i>, bao gồm cả đồ vật đã đặt.
+</td></tr></tbody></table></div>
+</dd>
+
+<dt>Nếu chơi không dùng mod:</dt>
+<dd>Có thể đổi <a href="../w/Farm_Maps.html">loại nông trại</a> bằng cách chỉnh sửa tệp lưu:
+
+<ol>
+<li><a href="#Edit_a_save">Mở tệp lưu để chỉnh sửa</a>.</li>
+<li>Tìm kiếm <samp>&lt;whichFarm&gt;</samp>. Con số ngay sau thẻ mở đó chính là mã loại nông trại.</li>
+<li>Đổi con số đó sang mã mong muốn:
+<div class="tbl-wrap cards"><table class="wikitable">
+
+<tbody><tr>
+<th>Mã
+</th>
+<th>Loại Nông Trại
+</th></tr>
+<tr>
+<td data-label="Mã">0
+</td>
+<td data-label="Loại Nông Trại">Nông Trại Tiêu Chuẩn
+</td></tr>
+<tr>
+<td data-label="Mã">1
+</td>
+<td data-label="Loại Nông Trại">Nông Trại Sông Nước
+</td></tr>
+<tr>
+<td data-label="Mã">2
+</td>
+<td data-label="Loại Nông Trại">Nông Trại Rừng
+</td></tr>
+<tr>
+<td data-label="Mã">3
+</td>
+<td data-label="Loại Nông Trại">Nông Trại Đỉnh Đồi
+</td></tr>
+<tr>
+<td data-label="Mã">4
+</td>
+<td data-label="Loại Nông Trại">Nông Trại Hoang Dã
+</td></tr>
+<tr>
+<td data-label="Mã">5
+</td>
+<td data-label="Loại Nông Trại">Nông Trại Bốn Góc
+</td></tr>
+<tr>
+<td data-label="Mã">6
+</td>
+<td data-label="Loại Nông Trại">Nông Trại Bãi Biển
+</td></tr>
+<tr>
+<td data-label="Mã">7
+</td>
+<td data-label="Loại Nông Trại">Nông Trại Đồng Cỏ
+</td></tr></tbody></table></div>
+</li>
+</ol>
+<p>Thao tác này sẽ đổi bản đồ nông trại, nhưng mọi vật thể đã đặt trên nông trại vẫn giữ nguyên vị trí cũ, có thể dẫn đến việc một số vật nằm ở vị trí không hợp lệ như cây mọc giữa hồ. Có thể ghi chú lại những vật nằm ngoài vùng hợp lệ, sau đó chuyển lại loại nông trại cũ để di dời chúng.
+</p>
+</dd>
+</dl>
+<h3 id="Xóa_NPC"><span id="Remove_an_NPC"></span>Xóa NPC</h3>
+<p>Có thể xóa một NPC khỏi tệp lưu (<i>ví dụ:</i> để sửa lỗi NPC bị kẹt vĩnh viễn ở vị trí không hợp lệ). Nếu NPC đó vẫn tồn tại trong dữ liệu trò chơi, họ sẽ tự xuất hiện lại khi tải lại tệp lưu. Chỉ nên dùng cách này như phương án cuối cùng, và thường không cần thiết khi dùng SMAPI vì SMAPI tự động loại bỏ NPC không hợp lệ.
+</p>
+<ol><li><a href="#Edit_a_save">Mở tệp lưu để chỉnh sửa</a>. Đảm bảo đã định dạng tệp cho dễ đọc theo đúng hướng dẫn đó.</li>
+<li>Xóa NPC:
+<ol><li>Tìm tên mặc định của NPC nằm giữa hai thẻ 'name' (<i>ví dụ:</i> để xóa Penny: <samp>&lt;name&gt;Penny&lt;/name&gt;</samp>).</li>
+<li>Xóa toàn bộ khối 'NPC' chứa dòng vừa tìm thấy, bắt đầu từ dòng <samp>&lt;NPC&gt;</samp> ngay trước đó cho đến hết dòng <samp>&lt;/NPC&gt;</samp> tiếp theo.</li></ol></li>
+<li><i>(tùy chọn)</i> Xóa dữ liệu tình bạn của NPC:
+<ol><li>Tìm tên mặc định của NPC nằm giữa hai thẻ 'string' (<i>ví dụ:</i> để xóa Penny: <samp>&lt;string&gt;Penny&lt;/string&gt;</samp>).</li>
+<li>Xóa toàn bộ khối 'item' chứa dòng vừa tìm thấy, bắt đầu từ dòng <samp>&lt;item&gt;</samp> ngay trước đó cho đến dòng <samp>&lt;/item&gt;</samp> tiếp theo.</li></ol></li></ol>
+</div>
+  </article>
+</main>
+<footer class="foot">
+  <p>Nội dung dựa trên <a href="https://stardewvalleywiki.com/" rel="noopener">Stardew Valley Wiki</a> (<a href="https://stardewvalleywiki.com/Saves" rel="noopener">bài gốc</a>), cấp phép <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" rel="noopener">CC BY-NC-SA 3.0</a>. Bản Việt hóa do cộng đồng AowVN thực hiện, cùng giấy phép, phi lợi nhuận.</p>
+  <p>Stardew Valley là sản phẩm của ConcernedApe. Đây là dự án cộng đồng, không phải trang chính thức.</p>
+</footer>
+<nav class="tabs-m" aria-label="Điều hướng nhanh">
+  <a href="../index.html"><b>⌂</b>Trang chủ</a>
+  <a href="../tim-kiem.html"><b>⌕</b>Tìm kiếm</a>
+  <a href="../tat-ca.html"><b>≡</b>Tất cả</a>
+  <button type="button" class="toc-open" hidden><b>☰</b>Mục lục</button>
+  <a href="../tai-ve.html"><b>⇩</b>Tải về</a>
+</nav>
+<script src="../assets/site.js?v=a05f865dd9" data-root="../" data-ver="a05f865dd9" defer></script>
+</body>
+</html>
