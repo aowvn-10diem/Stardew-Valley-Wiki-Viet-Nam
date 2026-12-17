@@ -1,0 +1,2800 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chiến thuật câu cá (Fishing Strategy) · Wiki Stardew Valley Việt hóa</title>
+<meta name="description" content="Wiki Stardew Valley bản tiếng Việt do cộng đồng AowVN dịch: vật phẩm, dân làng, câu cá, nông trại và mọi thứ về trò chơi.">
+<meta name="theme-color" content="#5a3b32">
+<link rel="icon" type="image/png" href="../assets/game/favicon.png?v=aed96ec063">
+<link rel="apple-touch-icon" href="../assets/game/apple-touch-icon.png?v=aed96ec063">
+<link rel="preload" href="../assets/fonts/StardewValley-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=aed96ec063">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.json"}}]},"eagerness":"moderate"}]}</script>
+</head>
+<body class="k-article">
+<a class="skip" href="#main">Bỏ qua, tới nội dung</a>
+<header class="bar">
+  <a class="logo" href="../index.html"><img class="chk" src="../assets/game/chicken.png" width="32" height="32" alt=""><span>Stardew Wiki <em>Việt hóa</em></span></a>
+  <form class="search" action="../tim-kiem.html" role="search">
+    <input name="q" type="search" placeholder="Tìm trong wiki, gõ có dấu hoặc không dấu" aria-label="Tìm kiếm" autocomplete="off">
+    <button type="submit" aria-label="Tìm">Tìm</button>
+  </form>
+  <span class="upd" title="Lần cập nhật nội dung wiki gần nhất"><b>Cập nhật</b><time datetime="2026-12-17T12:13+07:00">12:13, 17/12/2026</time></span>
+  <nav class="nav" aria-label="Chính">
+    <a href="../tat-ca.html">Tất cả bài</a>
+    <a class="dl-btn" href="../tai-ve.html">Tải bản Việt hóa</a>
+  </nav>
+</header>
+<main id="main" class="wrap k-article">
+  <aside class="side"><nav class="toc" aria-label="Mục lục"><div class="toc-h"><b class="toc-t">Mục lục</b><button type="button" class="toc-tg" aria-expanded="true">ẩn</button></div><ol><li class="l2"><a href="#Chiến_thuật_cơ_bản"><span class="tn">1</span><span class="tt">Chiến thuật cơ bản</span></a><ol><li class="l3"><a href="#Địa_điểm"><span class="tn">1.1</span><span class="tt">Địa điểm</span></a></li><li class="l3"><a href="#Vị_trí_phao_câu"><span class="tn">1.2</span><span class="tt">Vị trí phao câu</span></a></li><li class="l3"><a href="#Kỹ_năng_Câu_Cá"><span class="tn">1.3</span><span class="tt">Kỹ năng Câu Cá</span></a></li><li class="l3"><a href="#Câu_cá_khó"><span class="tn">1.4</span><span class="tt">Câu cá khó</span></a></li></ol></li><li class="l2"><a href="#Khu_vực_câu_cá"><span class="tn">2</span><span class="tt">Khu vực câu cá</span></a><ol><li class="l3"><a href="#Nông_trại"><span class="tn">2.1</span><span class="tt">Nông trại</span></a></li><li class="l3"><a href="#Thị_Trấn_Pelican"><span class="tn">2.2</span><span class="tt">Thị Trấn Pelican</span></a></li><li class="l3"><a href="#Rừng_Cindersap"><span class="tn">2.3</span><span class="tt">Rừng Cindersap</span></a></li><li class="l3"><a href="#Bãi_Biển"><span class="tn">2.4</span><span class="tt">Bãi Biển</span></a></li><li class="l3"><a href="#Dãy_Núi"><span class="tn">2.5</span><span class="tt">Dãy Núi</span></a></li><li class="l3"><a href="#Sa_mạc"><span class="tn">2.6</span><span class="tt">Sa mạc</span></a></li><li class="l3"><a href="#Cống_Ngầm"><span class="tn">2.7</span><span class="tt">Cống Ngầm</span></a></li><li class="l3"><a href="#Hầm_Mỏ"><span class="tn">2.8</span><span class="tt">Hầm Mỏ</span></a></li><li class="l3"><a href="#Khu_Rừng_Bí_Mật"><span class="tn">2.9</span><span class="tt">Khu Rừng Bí Mật</span></a></li><li class="l3"><a href="#Chợ_Đêm"><span class="tn">2.10</span><span class="tt">Chợ Đêm</span></a></li><li class="l3"><a href="#Hang_Bọ_Đột_Biến"><span class="tn">2.11</span><span class="tt">Hang Bọ Đột Biến</span></a></li><li class="l3"><a href="#Đầm_Lầy_Mụ_Phù_Thủy"><span class="tn">2.12</span><span class="tt">Đầm Lầy Mụ Phù Thủy</span></a></li><li class="l3"><a href="#Phía_Nam_Đảo"><span class="tn">2.13</span><span class="tt">Phía Nam Đảo</span></a></li><li class="l3"><a href="#Phía_Bắc_Đảo"><span class="tn">2.14</span><span class="tt">Phía Bắc Đảo</span></a></li><li class="l3"><a href="#Phía_Tây_Đảo"><span class="tn">2.15</span><span class="tt">Phía Tây Đảo</span></a></li><li class="l3"><a href="#Đông_Nam_Đảo"><span class="tn">2.16</span><span class="tt">Đông Nam Đảo</span></a></li><li class="l3"><a href="#Vịnh_Hải_Tặc"><span class="tn">2.17</span><span class="tt">Vịnh Hải Tặc</span></a></li><li class="l3"><a href="#Miệng_Núi_Lửa"><span class="tn">2.18</span><span class="tt">Miệng Núi Lửa</span></a></li></ol></li><li class="l2"><a href="#Bảng_theo_địa_điểm"><span class="tn">3</span><span class="tt">Bảng theo địa điểm</span></a><ol><li class="l3"><a href="#Thị_Trấn_Pelican_2"><span class="tn">3.1</span><span class="tt">Thị Trấn Pelican</span></a></li><li class="l3"><a href="#Bãi_Biển_2"><span class="tn">3.2</span><span class="tt">Bãi Biển</span></a></li><li class="l3"><a href="#Rừng_Cindersap_2"><span class="tn">3.3</span><span class="tt">Rừng Cindersap</span></a></li><li class="l3"><a href="#Dãy_Núi_2"><span class="tn">3.4</span><span class="tt">Dãy Núi</span></a></li><li class="l3"><a href="#Hầm_Mỏ_2"><span class="tn">3.5</span><span class="tt">Hầm Mỏ</span></a></li><li class="l3"><a href="#Khu_Rừng_Bí_Mật_2"><span class="tn">3.6</span><span class="tt">Khu Rừng Bí Mật</span></a></li><li class="l3"><a href="#Sa_mạc_2"><span class="tn">3.7</span><span class="tt">Sa mạc</span></a></li><li class="l3"><a href="#Cống_Ngầm_2"><span class="tn">3.8</span><span class="tt">Cống Ngầm</span></a></li><li class="l3"><a href="#Hang_Bọ_Đột_Biến_2"><span class="tn">3.9</span><span class="tt">Hang Bọ Đột Biến</span></a></li><li class="l3"><a href="#Đầm_Lầy_Mụ_Phù_Thủy_2"><span class="tn">3.10</span><span class="tt">Đầm Lầy Mụ Phù Thủy</span></a></li><li class="l3"><a href="#Phía_Bắc_Đảo_Gừng"><span class="tn">3.11</span><span class="tt">Phía Bắc Đảo Gừng</span></a></li><li class="l3"><a href="#Nam_&amp;_Đông_Nam_Đảo_Gừng"><span class="tn">3.12</span><span class="tt">Nam &amp; Đông Nam Đảo Gừng</span></a></li><li class="l3"><a href="#Vịnh_Hải_Tặc_2"><span class="tn">3.13</span><span class="tt">Vịnh Hải Tặc</span></a></li><li class="l3"><a href="#Phía_Tây_Đảo_Gừng"><span class="tn">3.14</span><span class="tt">Phía Tây Đảo Gừng</span></a></li></ol></li><li class="l2"><a href="#Đồ_họa_thông_tin_về_cá"><span class="tn">4</span><span class="tt">Đồ họa thông tin về cá</span></a></li></ol></nav></aside>
+  <article class="content" data-pagefind-body>
+<h1 class="pg-title" data-pagefind-meta="title">Chiến thuật câu cá <small class="pg-en" lang="en">Fishing Strategy</small></h1>
+<div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div style="clear: right; margin-bottom: .5em; float: right; padding: 0 0 0.8em 1.4em; background: none; width: auto;" class=""></div>
+<dl><dd><i>Để xem danh sách các loài cá và vị trí của chúng, hãy xem <a href="../w/Fish.html">Cá</a>.</i></dd>
+<dd><i>Để biết thông tin về Kỹ năng và Cơ chế Câu Cá, hãy xem <a href="../w/Fishing.html">Câu Cá</a>.</i></dd>
+<dd><i>Để xem mục lục bộ sưu tập cá hoàn chỉnh, hãy xem <a href="../w/Collections.html#Fish">Bộ sưu tập</a>.</i></dd>
+<dd><i>Xem thêm: <a href="../w/Tackle.html">Đồ Câu</a>, <a href="../w/Bait.html">Mồi</a></i></dd></dl>
+<p>Trang này cung cấp thông tin về <b>chiến thuật câu cá</b> trong <a href="../w/Stardew_Valley.html">Thung Lũng Stardew</a>.
+</p>
+<h2 id="Chiến_thuật_cơ_bản"><span id="Basics_of_Strategy"></span>Chiến thuật cơ bản</h2>
+<p>Khả năng xuất hiện của nhiều loài cá phụ thuộc vào nhiều yếu tố: vị trí điểm câu, mùa, thời gian trong ngày và thời tiết. Hãy chọn điểm câu phù hợp với điều kiện hiện tại khi cần để có cơ hội câu được loài cá mong muốn.
+</p>
+<h3 id="Địa_điểm"><span id="Locations"></span>Địa điểm</h3>
+<p>Các điểm câu thường được chia thành các loại biển, hồ và sông. Tuy nhiên, dù hầu hết điểm câu ở cùng loại vùng nước có chung danh sách cá, bản đồ cũng đóng vai trò nhất định. Ví dụ, con sông ở <a href="../w/Cindersap_Forest.html">Rừng Cindersap</a> không giống với con sông ở <a href="../w/Pelican_Town.html">Thị Trấn Pelican</a>. Các ao nhỏ thường có ít loài cá hơn (nếu có) so với vùng nước lớn và danh sách cá thường đặc thù theo bản đồ chứa ao đó. Lưu ý rằng nhìn chung, một địa điểm càng có ít loài cá thì tỷ lệ câu phải <a href="../w/Trash.html">rác</a> càng cao.
+</p><p><b>Cống Ngầm</b>
+</p><p><a href="../w/The_Sewers.html">Cống Ngầm</a> là một điểm câu dễ và hiệu quả, đặc biệt để luyện cấp kỹ năng Câu Cá hoặc săn kho báu. <a href="../w/Carp.html">Cá Chép</a> là loài cá dễ câu nhất trong trò chơi và là loài cá duy nhất ở Cống Ngầm (ngoài một con <a href="../w/Mutant_Carp.html">cá huyền thoại</a>). Vì vậy, hầu như mỗi lần quăng cần đều mang lại vật phẩm ngay lập tức hoặc nhanh chóng câu được Cá Chép.
+</p>
+<h3 id="Vị_trí_phao_câu"><span id="Bobber_Position"></span>Vị trí phao câu</h3>
+<p>Nhìn chung, cách tối ưu là quăng phao <a href="../w/Fishing.html#Distance_from_Land">càng xa bờ càng tốt</a>. Khoảng cách quăng cần xa rất quan trọng, đồng thời quăng về hướng đông/tây thay vì bắc/nam cũng có thể tăng khoảng cách, tương tự như việc câu ở vùng nước rộng mở. Ngoài việc ảnh hưởng đến chất lượng cá, khoảng cách tới bờ còn ảnh hưởng đến tỷ lệ câu trúng một số loài cá nhất định so với các loài khác. Dù tất cả cá thường (không phải huyền thoại) đều có thể câu cách bờ 1 ô, rất nhiều loài cá khó và giá trị cao lại có tỷ lệ xuất hiện cao hơn khi ở xa bờ hơn.
+</p><p><a href="../w/Fishing.html#Bubbles">Bong bóng nước</a> giúp tăng mạnh tốc độ cá cắn câu và cũng có thể thay đổi tỷ lệ tương đối của từng loài cá tại điểm câu. Quăng phao khéo léo vào mép vùng bong bóng cho phép hưởng lợi từ bong bóng ở mọi ô liền kề, giúp tăng thêm phần nào khoảng cách tới bờ.
+</p>
+<h3 id="Kỹ_năng_Câu_Cá"><span id="Fishing_Skill"></span>Kỹ năng Câu Cá</h3>
+<p>Cấp độ Câu Cá rất quan trọng vì mỗi cấp tăng thêm sẽ mở rộng thanh câu thêm 8 pixel. Thanh câu càng dài thì việc câu cá càng dễ. Thanh câu tiếp tục tăng theo mức này ngay cả khi anh/chị vượt quá cấp 10 (nhờ <a href="../w/Buffs.html">hiệu ứng tăng cường</a>). Điều này có nghĩa là thanh câu có thể lớn hơn nhiều so với mức tự nhiên ở cấp Câu Cá 10. Dùng cần câu có <a href="../w/Forge.html#Tool_enchantments">phù phép Bậc Thầy</a> cũng tăng kích thước thanh câu thêm 8 pixel. Mỗi <a href="../w/Cork_Bobber.html">Phao Câu Bần</a> sử dụng sẽ tăng thanh câu thêm 24 pixel. Dùng <a href="../w/Deluxe_Bait.html">Mồi Cao Cấp</a> tăng thanh câu thêm 12 pixel.
+</p>
+<h3 id="Câu_cá_khó"><span id="Catching_Difficult_Fish"></span>Câu cá khó</h3>
+<p>Cơ chế mở rộng thanh câu này đặc biệt hữu ích khi cố gắng câu những loài cá cực khó như <a href="../w/Fish.html#Legendary_Fish">Cá Huyền Thoại</a> và <a href="../w/Octopus.html">Bạch Tuộc</a>. Đạt Câu Cá cấp 10, sử dụng Cần Câu Iridium gắn <a href="../w/Cork_Bobber.html">Phao Câu Bần</a> cùng phù phép Bậc Thầy, và ăn món ăn (tốt hơn nếu chế biến cùng <a href="../w/Qi_Seasoning.html">Gia Vị Qi</a>) mang lại <a href="../w/Buffs.html">hiệu ứng</a> Câu Cá tạm thời (<b>ví dụ:</b> <a href="../w/Seafoam_Pudding.html">Bánh Pudding Bọt Biển</a>) đều sẽ giúp việc câu những loài cá khó này trở nên dễ xoay xở hơn nhiều.
+</p><p><a href="../w/Trap_Bobber.html">Phao Bẫy</a> cũng là một sự kết hợp tuyệt vời cùng thanh câu lớn, vì nó làm giảm đáng kể tốc độ thoát của các loài cá khó. <a href="../w/Statue_Of_Blessings.html#Blessing_Of_Waters">Phước Lành Của Nước</a> cũng có thể giúp câu cá dễ hơn nhờ giảm 25% độ khó của cá huyền thoại và 50% độ khó của cá thường (trừ <a href="../w/Carp.html">Cá Chép</a>), đồng thời khiến thanh tiến độ giảm chậm hơn 50% khi không kéo cá.
+</p>
+<h2 id="Khu_vực_câu_cá"><span id="Fishing_Zones"></span>Khu vực câu cá</h2>
+<p>Các hình ảnh sau đây thể hiện <a href="../w/Fishing.html#Distance_from_Land">khoảng cách tới bờ</a> dựa trên vị trí phao rơi xuống, được mã hóa theo màu sắc:
+<img data-img="1/14/DistanceKey.png" alt="" title="DistanceKey" loading="lazy" decoding="async" class="spr">
+</p><p>Lưu ý rằng các bản đồ này không chính xác trên iOS và Android do một <a href="../w/Fishing.html#Bugs">lỗi game</a>.
+</p>
+<h3 id="Nông_trại"><span id="The_Farm"></span><a href="../w/The_Farm.html">Nông trại</a></h3>
+<div class="tbl-wrap"><table>
+
+<tbody><tr>
+<td><b>Nông Trại Tiêu Chuẩn</b>
+</td>
+<td><b>Nông Trại Sông Nước</b>
+</td></tr>
+<tr>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="c/c3/StandardFarmDistances.png" alt="" title="StandardFarmDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="e/ec/RiverlandFarmDistances.png" alt="" title="RiverlandFarmDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td><b>Nông Trại Rừng</b>
+</td>
+<td><b>Nông Trại Đỉnh Đồi</b>
+</td></tr>
+<tr>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="3/3d/ForestFarmDistances.png" alt="" title="ForestFarmDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="f/f9/Hill-topFarmDistances.png" alt="" title="Hill-topFarmDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td><b>Nông Trại Hoang Dã</b>
+</td>
+<td><b>Nông Trại Bốn Góc</b>
+</td></tr>
+<tr>
+<td style="vertical-align: top;"><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="f/f8/WildernessFarmDistances.png" alt="" title="WildernessFarmDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="9/93/4CornersFarmDistances.png" alt="" title="4CornersFarmDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td><b>Nông Trại Bãi Biển</b>
+</td>
+<td><b>Nông Trại Đồng Cỏ</b>
+</td></tr>
+<tr>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="4/48/BeachFarmDistances.png" alt="" title="BeachFarmDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="8/81/Farm_RanchingDistances.png" alt="" title="Farm RanchingDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td>
+<h3 id="Thị_Trấn_Pelican"><span id="Pelican_Town"></span><a href="../w/Pelican_Town.html">Thị Trấn Pelican</a></h3>
+</td>
+<td>
+<h3 id="Rừng_Cindersap"><span id="Cindersap_Forest"></span><a href="../w/Cindersap_Forest.html">Rừng Cindersap</a></h3>
+</td></tr>
+<tr>
+<td style="vertical-align: top;"><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="9/9d/TownDistances.png" alt="" title="TownDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="8/87/ForestDistances.png" alt="" title="ForestDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td>
+<h3 id="Bãi_Biển"><span id="The_Beach"></span><a href="../w/The_Beach.html">Bãi Biển</a></h3>
+</td>
+<td>
+<h3 id="Dãy_Núi"><span id="The_Mountain"></span><a href="../w/The_Mountain.html">Dãy Núi</a></h3>
+</td></tr>
+<tr>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="8/87/BeachDistances.png" alt="" title="BeachDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td>
+<td style="vertical-align: top;"><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="8/87/MountainDistances.png" alt="" title="MountainDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td>
+<h3 id="Sa_mạc"><span id="The_Desert"></span><a href="../w/The_Desert.html">Sa mạc</a></h3>
+</td>
+<td>
+<h3 id="Cống_Ngầm"><span id="The_Sewers"></span><a href="../w/The_Sewers.html">Cống Ngầm</a></h3>
+</td></tr>
+<tr>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="a/a4/DesertDistances.png" alt="" title="DesertDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="f/fc/SewerDistances.png" alt="" title="SewerDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td>
+<h3 id="Hầm_Mỏ"><span id="The_Mines"></span><a href="../w/The_Mines.html">Hầm Mỏ</a></h3>
+</td>
+<td>
+<h3 id="Khu_Rừng_Bí_Mật"><span id="Secret_Woods"></span><a href="../w/Secret_Woods.html">Khu Rừng Bí Mật</a></h3>
+</td></tr>
+<tr>
+<td style="vertical-align: top;"><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="4/4d/MinesDistances.png" alt="" title="MinesDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption>Mine floors 20, 60, &amp; 100</figcaption></figure>
+</td>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="8/8e/SecretWoodsDistances.png" alt="" title="SecretWoodsDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td>
+<h3 id="Chợ_Đêm"><span id="Night_Market"></span><a href="../w/Night_Market.html">Chợ Đêm</a></h3>
+</td>
+<td>
+<h3 id="Hang_Bọ_Đột_Biến"><span id="Mutant_Bug_Lair"></span><a href="../w/Mutant_Bug_Lair.html">Hang Bọ Đột Biến</a></h3>
+</td></tr>
+<tr>
+<td style="vertical-align: top;"><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="1/19/SubmarineDistances.png" alt="" title="SubmarineDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption>Chuyến tàu ngầm ở <a href="../w/Night_Market.html">Chợ Đêm</a></figcaption></figure><div style="clear:both;"></div>
+</td>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="d/d2/MutantBugLairDistances.png" alt="" title="MutantBugLairDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td>
+<td style="vertical-align: top;">
+</td></tr>
+<tr>
+<td>
+<h3 id="Đầm_Lầy_Mụ_Phù_Thủy"><span id="Witch's_Swamp"></span><a href="../w/Witch~27s_Swamp.html">Đầm Lầy Mụ Phù Thủy</a></h3>
+</td>
+<td>
+<h3 id="Phía_Nam_Đảo"><span id="Island_South"></span><a href="../w/Ginger_Island.html#Island_South">Phía Nam Đảo</a></h3>
+</td></tr>
+<tr>
+<td style="vertical-align: top;"><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="4/46/SwampDistances.png" alt="" title="SwampDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="b/bf/IslandSouthDistances.png" alt="" title="IslandSouthDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td>
+<h3 id="Phía_Bắc_Đảo"><span id="Island_North"></span><a href="../w/Ginger_Island.html#Island_North">Phía Bắc Đảo</a></h3>
+</td>
+<td>
+<h3 id="Phía_Tây_Đảo"><span id="Island_West"></span><a href="../w/Ginger_Island.html#Island_West">Phía Tây Đảo</a></h3>
+</td></tr>
+<tr>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="c/c3/IslandNorthDistances.png" alt="" title="IslandNorthDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td>
+<td style="vertical-align: top;"><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="0/02/IslandWestDistances.png" alt="" title="IslandWestDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td>
+<h3 id="Đông_Nam_Đảo"><span id="Island_Southeast"></span><a href="../w/Ginger_Island.html#Island_Southeast">Đông Nam Đảo</a></h3>
+</td>
+<td>
+<h3 id="Vịnh_Hải_Tặc"><span id="Pirate_Cove"></span><a href="../w/Ginger_Island.html#Pirate_Cove">Vịnh Hải Tặc</a></h3>
+</td></tr>
+<tr>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="3/38/IslandSouthEastDistances.png" alt="" title="IslandSouthEastDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td>
+<td style="vertical-align: top;"><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="7/7f/IslandCaveDistances.png" alt="" title="IslandCaveDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td>
+<h3 id="Miệng_Núi_Lửa"><span id="Caldera"></span><a href="../w/Forge.html">Miệng Núi Lửa</a></h3>
+</td>
+<td>
+</td></tr>
+<tr>
+<td><figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="7/7c/CalderaDistances.png" alt="" title="CalderaDistances" loading="lazy" decoding="async" class="spr" width="180"><figcaption></figcaption></figure>
+</td></tr>
+<tr>
+<td>
+</td></tr></tbody></table></div>
+<h2 id="Bảng_theo_địa_điểm"><span id="Location_Tables"></span>Bảng theo địa điểm</h2>
+<h3 id="Thị_Trấn_Pelican_2"><span id="Pelican_Town_2"></span><a href="../w/Pelican_Town.html">Thị Trấn Pelican</a></h3>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #FBE3D5; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="9/9c/Spring.png" alt="" title="Spring" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Spring.html">Mùa Xuân</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><style data-mw-deduplicate="TemplateStyles:r2037">.mw-parser-output .nametemplate{margin:2px 5px 1px 2px;display:block;white-space:nowrap}.mw-parser-output .nametemplateinline{margin:2px 0 1px 2px;display:inline;white-space:nowrap}.mw-parser-output .nametemplate img,.mw-parser-output .nametemplateinline img{max-width:none}</style><span class="nametemplate"><img data-img="5/56/Sunfish.png" alt="" title="Sunfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sunfish.html">Cá Hoàng Hôn</a></span>
+</td>
+<td colspan="13" style="background: #FEBF15; text-align: center; line-height: 16px;"><i>Chỉ ngày nắng</i></td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="9/99/Catfish.png" alt="" title="Catfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Catfish.html">Cá Trê</a></span>
+</td>
+<td colspan="18" style="background: #09B0EE; text-align: center; line-height: 16px;"><i>Chỉ ngày mưa</i></td>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a5/Smallmouth_Bass.png" alt="" title="Smallmouth Bass" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Smallmouth_Bass.html">Cá Bass Miệng Nhỏ</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/ef/Shad.png" alt="" title="Shad" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Shad.html">Cá Cháy</a></span>
+</td>
+<td colspan="3" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="17" style="background: #09B0EE; text-align: center; line-height:16px;"><i>Chỉ ngày mưa</i></td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/82/Bream.png" alt="" title="Bream" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bream.html">Cá Bream</a></span>
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #C5DFB4; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="8/85/Summer.png" alt="" title="Summer" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Summer.html">Mùa Hè</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/14/Rainbow_Trout.png" alt="" title="Rainbow Trout" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Rainbow_Trout.html">Cá Hồi Vân</a></span>
+</td>
+<td colspan="13" style="background: #FEBF15; text-align: center; line-height: 16px;"><i>Chỉ ngày nắng</i></td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="5/56/Sunfish.png" alt="" title="Sunfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sunfish.html">Cá Hoàng Hôn</a></span>
+</td>
+<td colspan="13" style="background: #FEBF15; text-align: center; line-height: 16px;"><i>Chỉ ngày nắng</i></td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/31/Pike.png" alt="" title="Pike" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Pike.html">Cá Chó</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/ef/Shad.png" alt="" title="Shad" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Shad.html">Cá Cháy</a></span>
+</td>
+<td colspan="3" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="17" style="background: #09B0EE; text-align: center; line-height:16px;"><i>Chỉ ngày mưa</i></td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/82/Bream.png" alt="" title="Bream" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bream.html">Cá Bream</a></span>
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #FEE59A; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/5d/Fall.png" alt="" title="Fall" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Fall.html">Mùa Thu</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/e0/Salmon.png" alt="" title="Salmon" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Salmon.html">Cá Hồi</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/01/Tiger_Trout.png" alt="" title="Tiger Trout" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tiger_Trout.html">Cá Hồi Hổ</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="9/99/Catfish.png" alt="" title="Catfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Catfish.html">Cá Trê</a></span>
+</td>
+<td colspan="18" style="background: #09B0EE; text-align: center; line-height: 16px;"><i>Chỉ ngày mưa</i></td>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a5/Smallmouth_Bass.png" alt="" title="Smallmouth Bass" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Smallmouth_Bass.html">Cá Bass Miệng Nhỏ</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/ef/Shad.png" alt="" title="Shad" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Shad.html">Cá Cháy</a></span>
+</td>
+<td colspan="3" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="17" style="background: #09B0EE; text-align: center; line-height:16px;"><i>Chỉ ngày mưa</i></td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/05/Walleye.png" alt="" title="Walleye" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Walleye.html">Cá Walleye</a></span>
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="14" style="background: #09B0EE; text-align: center; line-height:16px;"><i>Chỉ ngày mưa</i></td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/82/Bream.png" alt="" title="Bream" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bream.html">Cá Bream</a></span>
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #BCD6ED; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="a/a7/Winter.png" alt="" title="Winter" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Winter.html">Mùa Đông</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/01/Tiger_Trout.png" alt="" title="Tiger Trout" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tiger_Trout.html">Cá Hồi Hổ</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/87/Lingcod.png" alt="" title="Lingcod" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Lingcod.html">Cá Lingcod</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="4/43/Perch.png" alt="" title="Perch" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Perch.html">Cá Rô</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/31/Pike.png" alt="" title="Pike" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Pike.html">Cá Chó</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/82/Bream.png" alt="" title="Bream" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bream.html">Cá Bream</a></span>
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Bãi_Biển_2"><span id="The_Beach_2"></span><a href="../w/The_Beach.html">Bãi Biển</a></h3>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #FBE3D5; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="9/9c/Spring.png" alt="" title="Spring" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Spring.html">Mùa Xuân</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/04/Sardine.png" alt="" title="Sardine" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sardine.html">Cá Mòi</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/85/Flounder.png" alt="" title="Flounder" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Flounder.html">Cá Bơn</a></span>
+</td>
+<td colspan="14" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="7/79/Anchovy.png" alt="" title="Anchovy" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Anchovy.html">Cá Cơm</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="f/f1/Herring.png" alt="" title="Herring" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Herring.html">Cá Trích</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/13/Seaweed.png" alt="" title="Seaweed" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Seaweed.html">Rong Biển</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/02/Halibut.png" alt="" title="Halibut" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Halibut.html">Cá Bơn Lớn</a></span>
+</td>
+<td colspan="5" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="9/91/Eel.png" alt="" title="Eel" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Eel.html">Cá Chình</a></span>
+</td>
+<td colspan="10" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="10" style="background: #09B0EE; text-align: center; line-height:16px;"><i>Chỉ ngày mưa</i></td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #C5DFB4; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="8/85/Summer.png" alt="" title="Summer" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Summer.html">Mùa Hè</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="5/5a/Octopus.png" alt="" title="Octopus" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Octopus.html">Bạch Tuộc</a></span>
+</td>
+<td colspan="7" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="13" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="7/73/Tilapia.png" alt="" title="Tilapia" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tilapia.html">Cá Rô Phi</a></span>
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="f/f2/Red_Mullet.png" alt="" title="Red Mullet" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Red_Mullet.html">Cá Đối Đỏ</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/d3/Red_Snapper.png" alt="" title="Red Snapper" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Red_Snapper.html">Cá Hồng Đỏ</a></span>
+</td>
+<td colspan="13" style="background: #09B0EE; text-align: center; line-height: 16px;"><i>Chỉ ngày mưa</i></td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="c/c5/Tuna.png" alt="" title="Tuna" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tuna.html">Cá Ngừ</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/85/Flounder.png" alt="" title="Flounder" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Flounder.html">Cá Bơn</a></span>
+</td>
+<td colspan="14" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/13/Seaweed.png" alt="" title="Seaweed" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Seaweed.html">Rong Biển</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/02/Halibut.png" alt="" title="Halibut" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Halibut.html">Cá Bơn Lớn</a></span>
+</td>
+<td colspan="5" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/ba/Pufferfish.png" alt="" title="Pufferfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Pufferfish.html">Cá Nóc</a></span>
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="4" style="background: #FEBF15; text-align: center; line-height: 16px;"><i>Chỉ ngày nắng</i></td>
+<td colspan="10" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/d5/Super_Cucumber.png" alt="" title="Super Cucumber" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Super_Cucumber.html">Hải Sâm Siêu Cấp</a></span>
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #FEE59A; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/5d/Fall.png" alt="" title="Fall" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Fall.html">Mùa Thu</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="7/73/Tilapia.png" alt="" title="Tilapia" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tilapia.html">Cá Rô Phi</a></span>
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/d3/Red_Snapper.png" alt="" title="Red Snapper" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Red_Snapper.html">Cá Hồng Đỏ</a></span>
+</td>
+<td colspan="13" style="background: #09B0EE; text-align: center; line-height: 16px;"><i>Chỉ ngày mưa</i></td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/04/Sardine.png" alt="" title="Sardine" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sardine.html">Cá Mòi</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a9/Sea_Cucumber.png" alt="" title="Sea Cucumber" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sea_Cucumber.html">Hải Sâm</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="7/79/Anchovy.png" alt="" title="Anchovy" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Anchovy.html">Cá Cơm</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/13/Seaweed.png" alt="" title="Seaweed" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Seaweed.html">Rong Biển</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/e1/Albacore.png" alt="" title="Albacore" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Albacore.html">Cá Ngừ Trắng</a></span>
+</td>
+<td colspan="5" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="9/91/Eel.png" alt="" title="Eel" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Eel.html">Cá Chình</a></span>
+</td>
+<td colspan="10" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="10" style="background: #09B0EE; text-align: center; line-height:16px;"><i>Chỉ ngày mưa</i></td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/d5/Super_Cucumber.png" alt="" title="Super Cucumber" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Super_Cucumber.html">Hải Sâm Siêu Cấp</a></span>
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #BCD6ED; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="a/a7/Winter.png" alt="" title="Winter" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Winter.html">Mùa Đông</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="f/f2/Red_Mullet.png" alt="" title="Red Mullet" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Red_Mullet.html">Cá Đối Đỏ</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/04/Sardine.png" alt="" title="Sardine" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sardine.html">Cá Mòi</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a9/Sea_Cucumber.png" alt="" title="Sea Cucumber" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sea_Cucumber.html">Hải Sâm</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="c/c5/Tuna.png" alt="" title="Tuna" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tuna.html">Cá Ngừ</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="f/f1/Herring.png" alt="" title="Herring" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Herring.html">Cá Trích</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/d3/Red_Snapper.png" alt="" title="Red Snapper" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Red_Snapper.html">Cá Hồng Đỏ</a></span>
+</td>
+<td colspan="13" style="background: #09B0EE; text-align: center; line-height: 16px;"><i>Chỉ ngày mưa</i></td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/13/Seaweed.png" alt="" title="Seaweed" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Seaweed.html">Rong Biển</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/e1/Albacore.png" alt="" title="Albacore" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Albacore.html">Cá Ngừ Trắng</a></span>
+</td>
+<td colspan="5" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/02/Halibut.png" alt="" title="Halibut" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Halibut.html">Cá Bơn Lớn</a></span>
+</td>
+<td colspan="5" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/81/Squid.png" alt="" title="Squid" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Squid.html">Mực Ống</a></span>
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Rừng_Cindersap_2"><span id="Cindersap_Forest_2"></span><a href="../w/Cindersap_Forest.html">Rừng Cindersap</a></h3>
+<p>Lưu ý rằng có ba điểm câu cá trong rừng: cái ao ở giữa, cùng con sông và thác nước ở phía nam.</p>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #FBE3D5; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="9/9c/Spring.png" alt="" title="Spring" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Spring.html">Mùa Xuân</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="1" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="5/56/Sunfish.png" alt="" title="Sunfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sunfish.html">Cá Hoàng Hôn</a></span>
+</td>
+<td style="background: #FBE3D5; line-height: 16px;">Sông</td>
+<td colspan="13" style="background: #FEBF15; text-align: center; line-height: 16px;"><i>Chỉ ngày nắng</i></td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="9/99/Catfish.png" alt="" title="Catfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Catfish.html">Cá Trê</a></span>
+</td>
+<td style="background: #FBE3D5; line-height: 16px;">Sông</td>
+<td colspan="18" style="background: #09B0EE; text-align: center; line-height: 16px;"><i>Chỉ ngày mưa</i></td>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/bd/Chub.png" alt="" title="Chub" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Chub.html">Cá Vây</a></span>
+</td>
+<td style="background: #FBE3D5; line-height: 16px;">Sông</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td style="background: #FBE3D5; line-height: 16px;">Sông/Ao</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a5/Smallmouth_Bass.png" alt="" title="Smallmouth Bass" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Smallmouth_Bass.html">Cá Bass Miệng Nhỏ</a></span>
+</td>
+<td style="background: #FBE3D5; line-height: 16px;">Ao</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/ef/Shad.png" alt="" title="Shad" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Shad.html">Cá Cháy</a></span>
+</td>
+<td style="background: #FBE3D5; line-height: 16px;">Sông</td>
+<td colspan="3" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="17" style="background: #09B0EE; text-align: center; line-height:16px;"><i>Chỉ ngày mưa</i></td></tr>
+<tr>
+<td colspan="1" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/82/Bream.png" alt="" title="Bream" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bream.html">Cá Bream</a></span>
+</td>
+<td style="background: #FBE3D5; line-height: 16px;">Sông</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/67/Goby.png" alt="" title="Goby" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Goby.html">Cá Bống</a></span>
+</td>
+<td style="background: #FBE3D5; line-height: 16px;">Thác nước</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #C5DFB4; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="8/85/Summer.png" alt="" title="Summer" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Summer.html">Mùa Hè</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="1" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/18/Dorado.png" alt="" title="Dorado" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Dorado.html">Cá Dorado</a></span>
+</td>
+<td style="background: #C5DFB4; line-height: 16px;">Sông</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/14/Rainbow_Trout.png" alt="" title="Rainbow Trout" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Rainbow_Trout.html">Cá Hồi Vân</a></span>
+</td>
+<td style="background: #C5DFB4; line-height: 16px;">Sông</td>
+<td colspan="13" style="background: #FEBF15; text-align: center; line-height: 16px;"><i>Chỉ ngày nắng</i></td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="5/56/Sunfish.png" alt="" title="Sunfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sunfish.html">Cá Hoàng Hôn</a></span>
+</td>
+<td style="background: #C5DFB4; line-height: 16px;">Sông</td>
+<td colspan="13" style="background: #FEBF15; text-align: center; line-height: 16px;"><i>Chỉ ngày nắng</i></td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/bd/Chub.png" alt="" title="Chub" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Chub.html">Cá Vây</a></span>
+</td>
+<td style="background: #C5DFB4; line-height: 16px;">Sông</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td style="background: #C5DFB4; line-height: 16px;">Sông/Ao</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/31/Pike.png" alt="" title="Pike" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Pike.html">Cá Chó</a></span>
+</td>
+<td style="background: #C5DFB4; line-height: 16px;">Sông/Ao</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/ef/Shad.png" alt="" title="Shad" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Shad.html">Cá Cháy</a></span>
+</td>
+<td style="background: #C5DFB4; line-height: 16px;">Sông</td>
+<td colspan="3" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="17" style="background: #09B0EE; text-align: center; line-height:16px;"><i>Chỉ ngày mưa</i></td></tr>
+<tr>
+<td colspan="1" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/82/Bream.png" alt="" title="Bream" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bream.html">Cá Bream</a></span>
+</td>
+<td style="background: #C5DFB4; line-height: 16px;">Sông</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/67/Goby.png" alt="" title="Goby" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Goby.html">Cá Bống</a></span>
+</td>
+<td style="background: #C5DFB4; line-height: 16px;">Thác nước</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #FEE59A; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/5d/Fall.png" alt="" title="Fall" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Fall.html">Mùa Thu</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/e0/Salmon.png" alt="" title="Salmon" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Salmon.html">Cá Hồi</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Sông</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/01/Tiger_Trout.png" alt="" title="Tiger Trout" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tiger_Trout.html">Cá Hồi Hổ</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Sông</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="9/99/Catfish.png" alt="" title="Catfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Catfish.html">Cá Trê</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Sông</td>
+<td colspan="18" style="background: #09B0EE; text-align: center; line-height: 16px;"><i>Chỉ ngày mưa</i></td>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/bd/Chub.png" alt="" title="Chub" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Chub.html">Cá Vây</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Sông</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/33/Midnight_Carp.png" alt="" title="Midnight Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Midnight_Carp.html">Cá Chép Nửa Đêm</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Ao</td>
+<td colspan="16" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="4" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Sông/Ao</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a5/Smallmouth_Bass.png" alt="" title="Smallmouth Bass" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Smallmouth_Bass.html">Cá Bass Miệng Nhỏ</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Ao</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/ef/Shad.png" alt="" title="Shad" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Shad.html">Cá Cháy</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Sông</td>
+<td colspan="3" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="17" style="background: #09B0EE; text-align: center; line-height:16px;"><i>Chỉ ngày mưa</i></td></tr>
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/05/Walleye.png" alt="" title="Walleye" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Walleye.html">Cá Walleye</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Sông/Ao</td>
+<td colspan="6" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="14" style="background: #09B0EE; text-align: center; line-height:16px;"><i>Chỉ ngày mưa</i></td></tr>
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/82/Bream.png" alt="" title="Bream" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bream.html">Cá Bream</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Sông</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/e0/Salmon.png" alt="" title="Salmon" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Salmon.html">Cá Hồi</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Sông/Thác nước</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/67/Goby.png" alt="" title="Goby" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Goby.html">Cá Bống</a></span>
+</td>
+<td style="background: #FEE59A; line-height: 16px;">Thác nước</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #BCD6ED; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="a/a7/Winter.png" alt="" title="Winter" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Winter.html">Mùa Đông</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="1" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/01/Tiger_Trout.png" alt="" title="Tiger Trout" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tiger_Trout.html">Cá Hồi Hổ</a></span>
+</td>
+<td style="background: #BCD6ED; line-height: 16px;">Sông</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/bd/Chub.png" alt="" title="Chub" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Chub.html">Cá Vây</a></span>
+</td>
+<td style="background: #BCD6ED; line-height: 16px;">Sông</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/33/Midnight_Carp.png" alt="" title="Midnight Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Midnight_Carp.html">Cá Chép Nửa Đêm</a></span>
+</td>
+<td style="background: #BCD6ED; line-height: 16px;">Ao</td>
+<td colspan="16" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="4" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td style="background: #BCD6ED; line-height: 16px;">Sông/Ao</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/87/Lingcod.png" alt="" title="Lingcod" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Lingcod.html">Cá Lingcod</a></span>
+</td>
+<td style="background: #BCD6ED; line-height: 16px;">Sông</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="4/43/Perch.png" alt="" title="Perch" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Perch.html">Cá Rô</a></span>
+</td>
+<td style="background: #BCD6ED; line-height: 16px;">Sông/Ao</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/31/Pike.png" alt="" title="Pike" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Pike.html">Cá Chó</a></span>
+</td>
+<td style="background: #BCD6ED; line-height: 16px;">Sông/Ao</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/82/Bream.png" alt="" title="Bream" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bream.html">Cá Bream</a></span>
+</td>
+<td style="background: #BCD6ED; line-height: 16px;">Sông</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/67/Goby.png" alt="" title="Goby" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Goby.html">Cá Bống</a></span>
+</td>
+<td style="background: #BCD6ED; line-height: 16px;">Thác nước</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Dãy_Núi_2"><span id="The_Mountain_2"></span><a href="../w/The_Mountain.html">Dãy Núi</a></h3>
+<p>Lưu ý rằng đây là hồ nước bên ngoài <a href="../w/The_Mines.html">Hầm Mỏ</a>.</p>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #FBE3D5; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="9/9c/Spring.png" alt="" title="Spring" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Spring.html">Mùa Xuân</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/11/Largemouth_Bass.png" alt="" title="Largemouth Bass" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Largemouth_Bass.html">Cá Bass Miệng Lớn</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/db/Bullhead.png" alt="" title="Bullhead" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bullhead.html">Cá Trê Bò</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a8/Carp.png" alt="" title="Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Carp.html">Cá Chép</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/bd/Chub.png" alt="" title="Chub" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Chub.html">Cá Vây</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FBE3D5; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #C5DFB4; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="8/85/Summer.png" alt="" title="Summer" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Summer.html">Mùa Hè</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/11/Largemouth_Bass.png" alt="" title="Largemouth Bass" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Largemouth_Bass.html">Cá Bass Miệng Lớn</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/14/Rainbow_Trout.png" alt="" title="Rainbow Trout" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Rainbow_Trout.html">Cá Hồi Vân</a></span>
+</td>
+<td colspan="13" style="background: #FEBF15; text-align: center; line-height: 16px;"><i>Chỉ ngày nắng</i></td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="4/42/Sturgeon.png" alt="" title="Sturgeon" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sturgeon.html">Cá Tầm</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/db/Bullhead.png" alt="" title="Bullhead" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bullhead.html">Cá Trê Bò</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a8/Carp.png" alt="" title="Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Carp.html">Cá Chép</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/bd/Chub.png" alt="" title="Chub" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Chub.html">Cá Vây</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #C5DFB4; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #FEE59A; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/5d/Fall.png" alt="" title="Fall" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Fall.html">Mùa Thu</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/11/Largemouth_Bass.png" alt="" title="Largemouth Bass" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Largemouth_Bass.html">Cá Bass Miệng Lớn</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/db/Bullhead.png" alt="" title="Bullhead" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bullhead.html">Cá Trê Bò</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a8/Carp.png" alt="" title="Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Carp.html">Cá Chép</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/bd/Chub.png" alt="" title="Chub" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Chub.html">Cá Vây</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/05/Walleye.png" alt="" title="Walleye" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Walleye.html">Cá Walleye</a></span>
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="14" style="background: #09B0EE; text-align: center; line-height:16px;"><i>Chỉ ngày mưa</i></td></tr>
+<tr>
+<td colspan="2" style="background: #FEE59A; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/33/Midnight_Carp.png" alt="" title="Midnight Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Midnight_Carp.html">Cá Chép Nửa Đêm</a></span>
+</td>
+<td colspan="16" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="4" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #BCD6ED; text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="a/a7/Winter.png" alt="" title="Winter" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Winter.html">Mùa Đông</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/11/Largemouth_Bass.png" alt="" title="Largemouth Bass" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Largemouth_Bass.html">Cá Bass Miệng Lớn</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="4/42/Sturgeon.png" alt="" title="Sturgeon" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sturgeon.html">Cá Tầm</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/db/Bullhead.png" alt="" title="Bullhead" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Bullhead.html">Cá Trê Bò</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/bd/Chub.png" alt="" title="Chub" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Chub.html">Cá Vây</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/87/Lingcod.png" alt="" title="Lingcod" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Lingcod.html">Cá Lingcod</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="4/43/Perch.png" alt="" title="Perch" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Perch.html">Cá Rô</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #BCD6ED; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/33/Midnight_Carp.png" alt="" title="Midnight Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Midnight_Carp.html">Cá Chép Nửa Đêm</a></span>
+</td>
+<td colspan="16" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="4" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Hầm_Mỏ_2"><span id="The_Mines_2"></span><a href="../w/The_Mines.html">Hầm Mỏ</a></h3>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #rgba(255, 255, 255, 0.58); text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/55/All_Seasons_Icon.png" alt="" title="All Seasons Icon" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Seasons.html">Tất cả</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="7/72/Ghostfish.png" alt="" title="Ghostfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Ghostfish.html">Cá Ma</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Floors 20, 60
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="0/03/Stonefish.png" alt="" title="Stonefish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Stonefish.html">Cá Đá</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Floor 20
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+
+
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Tất cả</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+
+
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="f/f7/White_Algae.png" alt="" title="White Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/White_Algae.html">Tảo Trắng</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Tất cả</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/63/Ice_Pip.png" alt="" title="Ice Pip" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Ice_Pip.html">Cá Băng Nhỏ</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Floor 60
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="1/12/Lava_Eel.png" alt="" title="Lava Eel" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Lava_Eel.html">Lươn Dung Nham</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Floor 100
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Khu_Rừng_Bí_Mật_2"><span id="Secret_Woods_2"></span><a href="../w/Secret_Woods.html">Khu Rừng Bí Mật</a></h3>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #rgba(255, 255, 255, 0.58); text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/55/All_Seasons_Icon.png" alt="" title="All Seasons Icon" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Seasons.html">Tất cả</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a8/Carp.png" alt="" title="Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Carp.html">Cá Chép</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="9/97/Woodskip.png" alt="" title="Woodskip" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Woodskip.html">Cá Gỗ</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="9/99/Catfish.png" alt="" title="Catfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Catfish.html">Cá Trê</a></span>
+</td>
+<td colspan="18" style="background: #09B0EE; text-align: center; line-height: 16px;"><i>Chỉ ngày mưa</i></td>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Sa_mạc_2"><span id="The_Desert_2"></span><a href="../w/The_Desert.html">Sa mạc</a></h3>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #rgba(255, 255, 255, 0.58); text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/55/All_Seasons_Icon.png" alt="" title="All Seasons Icon" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Seasons.html">Tất cả</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/bb/Sandfish.png" alt="" title="Sandfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Sandfish.html">Cá Cát</a></span>
+</td>
+<td colspan="14" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="7/76/Scorpion_Carp.png" alt="" title="Scorpion Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Scorpion_Carp.html">Cá Chép Bọ Cạp</a></span>
+</td>
+<td colspan="14" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Cống_Ngầm_2"><span id="The_Sewers_2"></span><a href="../w/The_Sewers.html">Cống Ngầm</a></h3>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #rgba(255, 255, 255, 0.58); text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/55/All_Seasons_Icon.png" alt="" title="All Seasons Icon" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Seasons.html">Tất cả</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a8/Carp.png" alt="" title="Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Carp.html">Cá Chép</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="f/f7/White_Algae.png" alt="" title="White Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/White_Algae.html">Tảo Trắng</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Hang_Bọ_Đột_Biến_2"><span id="Mutant_Bug_Lair_2"></span><a href="../w/Mutant_Bug_Lair.html">Hang Bọ Đột Biến</a></h3>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #rgba(255, 255, 255, 0.58); text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/55/All_Seasons_Icon.png" alt="" title="All Seasons Icon" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Seasons.html">Tất cả</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/a8/Carp.png" alt="" title="Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Carp.html">Cá Chép</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/34/Slimejack.png" alt="" title="Slimejack" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Slimejack.html">Cá Slime</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="f/f7/White_Algae.png" alt="" title="White Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/White_Algae.html">Tảo Trắng</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Đầm_Lầy_Mụ_Phù_Thủy_2"><span id="Witch's_Swamp_2"></span><a href="../w/Witch~27s_Swamp.html">Đầm Lầy Mụ Phù Thủy</a></h3>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #rgba(255, 255, 255, 0.58); text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/55/All_Seasons_Icon.png" alt="" title="All Seasons Icon" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Seasons.html">Tất cả</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="a/ad/Void_Salmon.png" alt="" title="Void Salmon" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Void_Salmon.html">Cá Hồi Hư Không</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="9/99/Catfish.png" alt="" title="Catfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Catfish.html">Cá Trê</a></span>
+</td>
+<td colspan="18" style="background: #09B0EE; text-align: center; line-height: 16px;"><i>Chỉ ngày mưa</i></td>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="6/6d/Green_Algae.png" alt="" title="Green Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Green_Algae.html">Tảo Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="f/f7/White_Algae.png" alt="" title="White Algae" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/White_Algae.html">Tảo Trắng</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Phía_Bắc_Đảo_Gừng"><span id="Ginger_Island_North"></span>Phía Bắc <a href="../w/Ginger_Island.html">Đảo Gừng</a></h3>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #rgba(255, 255, 255, 0.58); text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/55/All_Seasons_Icon.png" alt="" title="All Seasons Icon" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Seasons.html">Tất cả</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/ee/Blue_Discus.png" alt="" title="Blue Discus" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Blue_Discus.html">Cá Đĩa Xanh</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/33/Midnight_Carp.png" alt="" title="Midnight Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Midnight_Carp.html">Cá Chép Nửa Đêm</a></span>
+</td>
+<td colspan="16" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="4" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="7/73/Tilapia.png" alt="" title="Tilapia" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tilapia.html">Cá Rô Phi</a></span>
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Nam_&amp;_Đông_Nam_Đảo_Gừng"><span id="Ginger_Island_South_&amp;_Southeast"></span>Nam &amp; Đông Nam <a href="../w/Ginger_Island.html">Đảo Gừng</a></h3>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #rgba(255, 255, 255, 0.58); text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/55/All_Seasons_Icon.png" alt="" title="All Seasons Icon" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Seasons.html">Tất cả</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/85/Flounder.png" alt="" title="Flounder" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Flounder.html">Cá Bơn</a></span>
+</td>
+<td colspan="14" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/bb/Lionfish.png" alt="" title="Lionfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Lionfish.html">Cá Sư Tử</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/ba/Pufferfish.png" alt="" title="Pufferfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Pufferfish.html">Cá Nóc</a></span>
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="4" style="background: #FEBF15; text-align: center; line-height: 16px;"><i>Chỉ ngày nắng</i></td>
+<td colspan="10" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/d5/Super_Cucumber.png" alt="" title="Super Cucumber" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Super_Cucumber.html">Hải Sâm Siêu Cấp</a></span>
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="c/c5/Tuna.png" alt="" title="Tuna" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tuna.html">Cá Ngừ</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Vịnh_Hải_Tặc_2"><span id="Pirate_Cove_2"></span>Vịnh Hải Tặc</h3>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #rgba(255, 255, 255, 0.58); text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/55/All_Seasons_Icon.png" alt="" title="All Seasons Icon" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Seasons.html">Tất cả</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/85/Flounder.png" alt="" title="Flounder" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Flounder.html">Cá Bơn</a></span>
+</td>
+<td colspan="14" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/ba/Pufferfish.png" alt="" title="Pufferfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Pufferfish.html">Cá Nóc</a></span>
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="4" style="background: #FEBF15; text-align: center; line-height: 16px;"><i>Chỉ ngày nắng</i></td>
+<td colspan="10" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/3a/Stingray.png" alt="" title="Stingray" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Stingray.html">Cá Đuối Gai</a></span>
+</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/d5/Super_Cucumber.png" alt="" title="Super Cucumber" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Super_Cucumber.html">Hải Sâm Siêu Cấp</a></span>
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="2" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="c/c5/Tuna.png" alt="" title="Tuna" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tuna.html">Cá Ngừ</a></span>
+</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h3 id="Phía_Tây_Đảo_Gừng"><span id="Ginger_Island_West"></span>Phía Tây <a href="../w/Ginger_Island.html">Đảo Gừng</a></h3>
+<p>Lưu ý rằng ở Phía Tây Đảo Gừng có hai loại nước: nước ngọt và nước biển. Cây cầu ván cực nam bắc qua sông là ranh giới giữa hai vùng. Nước biển nằm ở phía tây và phía nam; ao và phần sông phía bắc cây cầu ván cực nam là nước ngọt.</p>
+<div class="tbl-wrap"><table class="wikitable">
+<tbody><tr>
+<th colspan="2">
+</th>
+<th colspan="20">Thời gian</th></tr>
+<tr>
+<td colspan="2" style="width:200px; height: 60px; background: #rgba(255, 255, 255, 0.58); text-align: center; font-weight:bold;"><span style="display:inline; margin-right:0;"><img data-img="5/55/All_Seasons_Icon.png" alt="" title="All Seasons Icon" loading="lazy" decoding="async" class="spr" width="24"> <a href="../w/Seasons.html">Tất cả</a></span>
+</td>
+<th width="16" style="background: #9AD4E2;">6
+</th>
+<th width="16" style="background: #9AD4E2;">7
+</th>
+<th width="16" style="background: #9AD4E2;">8
+</th>
+<th width="16" style="background: #9AD4E2;">9
+</th>
+<th width="16" style="background: #BFF2FF;">10
+</th>
+<th width="16" style="background: #BFF2FF;">11
+</th>
+<th width="16" style="background: #BFF2FF;">12
+</th>
+<th width="16" style="background: #BFF2FF;">1
+</th>
+<th width="16" style="background: #BFF2FF;">2
+</th>
+<th width="16" style="background: #A1EDFF;">3
+</th>
+<th width="16" style="background: #A1EDFF;">4
+</th>
+<th width="16" style="background: #84C1FF;">5
+</th>
+<th width="16" style="background: #84C1FF;">6
+</th>
+<th width="16" style="background: #84C1FF;">7
+</th>
+<th width="16" style="background: #959FD9;">8
+</th>
+<th width="16" style="background: #959FD9;">9
+</th>
+<th width="16" style="background: #959FD9;">10
+</th>
+<th width="16" style="background: #656A89;">11
+</th>
+<th width="16" style="background: #656A89;">12
+</th>
+<th width="16" style="background: #656A89;">1
+</th></tr>
+
+
+
+
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="8/85/Flounder.png" alt="" title="Flounder" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Flounder.html">Cá Bơn</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Biển</td>
+<td colspan="14" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="6" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/bb/Lionfish.png" alt="" title="Lionfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Lionfish.html">Cá Sư Tử</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Biển</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="5/5a/Octopus.png" alt="" title="Octopus" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Octopus.html">Bạch Tuộc</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Biển</td>
+<td colspan="7" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="13" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="b/ba/Pufferfish.png" alt="" title="Pufferfish" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Pufferfish.html">Cá Nóc</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Biển</td>
+<td colspan="6" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="4" style="background: #FEBF15; text-align: center; line-height: 16px;"><i>Chỉ ngày nắng</i></td>
+<td colspan="10" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="d/d5/Super_Cucumber.png" alt="" title="Super Cucumber" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Super_Cucumber.html">Hải Sâm Siêu Cấp</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Biển</td>
+<td colspan="12" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="c/c5/Tuna.png" alt="" title="Tuna" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tuna.html">Cá Ngừ</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Biển</td>
+<td colspan="13" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="7" style="background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="e/ee/Blue_Discus.png" alt="" title="Blue Discus" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Blue_Discus.html">Cá Đĩa Xanh</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Nước ngọt</td>
+<td colspan="20" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="0" style="display:none; background: #; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="3/33/Midnight_Carp.png" alt="" title="Midnight Carp" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Midnight_Carp.html">Cá Chép Nửa Đêm</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Nước ngọt</td>
+<td colspan="16" style="background: #; text-align: center; line-height: 16px;">
+</td>
+<td colspan="4" style="background: #90CF53; text-align: center; line-height:16px;">
+</td></tr>
+<tr>
+<td colspan="1" style="background: #; text-align: center; line-height:16px;"><span class="nametemplate"><img data-img="7/73/Tilapia.png" alt="" title="Tilapia" loading="lazy" decoding="async" class="spr" width="16"> <a href="../w/Tilapia.html">Cá Rô Phi</a></span>
+</td>
+<td style="background: #; line-height: 16px;">Nước ngọt</td>
+<td colspan="8" style="background: #90CF53; text-align: center; line-height: 16px;">
+</td>
+<td colspan="12" style="background: #; text-align: center; line-height:16px;">
+</td></tr></tbody></table></div>
+<h2 id="Đồ_họa_thông_tin_về_cá"><span id="Fish_Infograph"></span>Đồ họa thông tin về cá</h2>
+<p>Lưu ý rằng điểm khác biệt duy nhất giữa hai hình ảnh là phần nền.
+</p>
+<figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="9/93/Fishing_Infograph_Night.png" alt="" title="Fishing Infograph Night" loading="lazy" decoding="async" class="spr" width="180"><figcaption>Night background</figcaption></figure>
+<figure class="mw-default-size mw-halign-left" typeof="mw:Error mw:File/Thumb"><img data-img="a/af/Fishing_Infograph_Day.png" alt="" title="Fishing Infograph Day" loading="lazy" decoding="async" class="spr" width="180"><figcaption>Day background</figcaption></figure>
+</div>
+  </article>
+</main>
+<footer class="foot">
+  <p>Nội dung dựa trên <a href="https://stardewvalleywiki.com/" rel="noopener">Stardew Valley Wiki</a> (<a href="https://stardewvalleywiki.com/Fishing_Strategy" rel="noopener">bài gốc</a>), cấp phép <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" rel="noopener">CC BY-NC-SA 3.0</a>. Bản Việt hóa do cộng đồng AowVN thực hiện, cùng giấy phép, phi lợi nhuận.</p>
+  <p>Stardew Valley là sản phẩm của ConcernedApe. Đây là dự án cộng đồng, không phải trang chính thức.</p>
+</footer>
+<nav class="tabs-m" aria-label="Điều hướng nhanh">
+  <a href="../index.html"><b>⌂</b>Trang chủ</a>
+  <a href="../tim-kiem.html"><b>⌕</b>Tìm kiếm</a>
+  <a href="../tat-ca.html"><b>≡</b>Tất cả</a>
+  <button type="button" class="toc-open" hidden><b>☰</b>Mục lục</button>
+  <a href="../tai-ve.html"><b>⇩</b>Tải về</a>
+</nav>
+<script src="../assets/site.js?v=aed96ec063" data-root="../" data-ver="aed96ec063" defer></script>
+</body>
+</html>

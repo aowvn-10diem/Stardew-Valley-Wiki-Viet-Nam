@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chiến đấu/Cơ chế (Combat/Mechanics) · Wiki Stardew Valley Việt hóa</title>
+<meta name="description" content="Wiki Stardew Valley bản tiếng Việt do cộng đồng AowVN dịch: vật phẩm, dân làng, câu cá, nông trại và mọi thứ về trò chơi.">
+<meta name="theme-color" content="#5a3b32">
+<link rel="icon" type="image/png" href="../assets/game/favicon.png?v=aed96ec063">
+<link rel="apple-touch-icon" href="../assets/game/apple-touch-icon.png?v=aed96ec063">
+<link rel="preload" href="../assets/fonts/StardewValley-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=aed96ec063">
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/*.json"}}]},"eagerness":"moderate"}]}</script>
+</head>
+<body class="k-article">
+<a class="skip" href="#main">Bỏ qua, tới nội dung</a>
+<header class="bar">
+  <a class="logo" href="../index.html"><img class="chk" src="../assets/game/chicken.png" width="32" height="32" alt=""><span>Stardew Wiki <em>Việt hóa</em></span></a>
+  <form class="search" action="../tim-kiem.html" role="search">
+    <input name="q" type="search" placeholder="Tìm trong wiki, gõ có dấu hoặc không dấu" aria-label="Tìm kiếm" autocomplete="off">
+    <button type="submit" aria-label="Tìm">Tìm</button>
+  </form>
+  <span class="upd" title="Lần cập nhật nội dung wiki gần nhất"><b>Cập nhật</b><time datetime="2026-12-17T12:13+07:00">12:13, 17/12/2026</time></span>
+  <nav class="nav" aria-label="Chính">
+    <a href="../tat-ca.html">Tất cả bài</a>
+    <a class="dl-btn" href="../tai-ve.html">Tải bản Việt hóa</a>
+  </nav>
+</header>
+<main id="main" class="wrap k-article">
+  <aside class="side"><nav class="toc" aria-label="Mục lục"><div class="toc-h"><b class="toc-t">Mục lục</b><button type="button" class="toc-tg" aria-expanded="true">ẩn</button></div><ol><li class="l2"><a href="#Sát_thương"><span class="tn">1</span><span class="tt">Sát thương</span></a><ol><li class="l3"><a href="#Tổng_quan_công_thức"><span class="tn">1.1</span><span class="tt">Tổng quan công thức</span></a></li><li class="l3"><a href="#Tính_sát_thương_cơ_bản"><span class="tn">1.2</span><span class="tt">Tính sát thương cơ bản</span></a></li><li class="l3"><a href="#Kiểm_tra_đòn_chí_mạng"><span class="tn">1.3</span><span class="tt">Kiểm tra đòn chí mạng</span></a></li><li class="l3"><a href="#Thưởng_chỉ_số_Tấn_công"><span class="tn">1.4</span><span class="tt">Thưởng chỉ số Tấn công</span></a></li><li class="l3"><a href="#Thưởng_nghề_nghiệp"><span class="tn">1.5</span><span class="tt">Thưởng nghề nghiệp</span></a></li><li class="l3"><a href="#Nghề_Kẻ_Liều_Mạng"><span class="tn">1.6</span><span class="tt">Nghề Kẻ Liều Mạng</span></a></li><li class="l3"><a href="#Phù_phép"><span class="tn">1.7</span><span class="tt">Phù phép</span></a></li><li class="l3"><a href="#Phòng_thủ_của_quái_vật"><span class="tn">1.8</span><span class="tt">Phòng thủ của quái vật</span></a></li></ol></li><li class="l2"><a href="#Tỉ_lệ_chí_mạng"><span class="tn">2</span><span class="tt">Tỉ lệ chí mạng</span></a><ol><li class="l3"><a href="#Cách_tính"><span class="tn">2.1</span><span class="tt">Cách tính</span></a></li><li class="l3"><a href="#Ví_dụ"><span class="tn">2.2</span><span class="tt">Ví dụ</span></a></li></ol></li><li class="l2"><a href="#Sát_thương_chí_mạng"><span class="tn">3</span><span class="tt">Sát thương chí mạng</span></a><ol><li class="l3"><a href="#Cách_tính_2"><span class="tn">3.1</span><span class="tt">Cách tính</span></a></li><li class="l3"><a href="#Ví_dụ_2"><span class="tn">3.2</span><span class="tt">Ví dụ</span></a></li></ol></li><li class="l2"><a href="#Phòng_thủ_của_người_chơi"><span class="tn">4</span><span class="tt">Phòng thủ của người chơi</span></a><ol><li class="l3"><a href="#Biên_độ_sát_thương"><span class="tn">4.1</span><span class="tt">Biên độ sát thương</span></a></li><li class="l3"><a href="#Xác_định_phòng_thủ_của_người_chơi"><span class="tn">4.2</span><span class="tt">Xác định phòng thủ của người chơi</span></a></li><li class="l3"><a href="#Áp_dụng_sát_thương"><span class="tn">4.3</span><span class="tt">Áp dụng sát thương</span></a></li></ol></li><li class="l2"><a href="#Tham_khảo"><span class="tn">5</span><span class="tt">Tham khảo</span></a></li></ol></nav></aside>
+  <article class="content" data-pagefind-body>
+<h1 class="pg-title" data-pagefind-meta="title">Chiến đấu/Cơ chế <small class="pg-en" lang="en">Combat/Mechanics</small></h1>
+<div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><dl><dd><i>Bài viết này nói về cơ chế chiến đấu. Về thông tin <a href="../w/Skills.html">kỹ năng</a> <a href="../w/Combat.html">Chiến Đấu</a>, xem Chiến Đấu.</i></dd></dl>
+<h2 id="Sát_thương"><span id="Damage"></span>Sát thương</h2>
+<p>Trong Thung Lũng Stardew, sát thương gây lên quái vật được quyết định bởi sự kết hợp giữa chỉ số vũ khí, nhẫn, nghề nghiệp và <a href="../w/Luck.html">May Mắn</a>.
+</p>
+<h3 id="Tổng_quan_công_thức"><span id="Formula_overview"></span>Tổng quan công thức</h3>
+<p><code>
+FinalDamage = (BaseDamage × CritMultiplier (if crit)<br>
+    + Attack (stat) × 3)<br>
+    × FighterBonus (×1.1 if active)<br>
+    × BruteBonus (×1.15 if active)<br>
+    × DesperadoBonus (×2 if crit and active)<br>
+    → Modified by enchantments<br>
+    → Reduced by monster defense</code>
+</p>
+<h3 id="Tính_sát_thương_cơ_bản"><span id="Base_damage_roll"></span>Tính sát thương cơ bản</h3>
+<ul><li>Một giá trị ngẫu nhiên được chọn trong khoảng từ <samp>minDamage</samp> đến <samp>maxDamage</samp> của vũ khí.</li>
+<li><a href="../w/Forge.html#Weapon_forging">Rèn Hồng Ngọc</a> tăng <samp>minDamage</samp> và <samp>maxDamage</samp> của vũ khí thêm 10% cho mỗi viên Hồng Ngọc (tối đa 3 viên)<sup id="cite_ref-rubyenchantment_1-0" class="reference"><a href="#cite_note-rubyenchantment-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup>. Rèn ba lần Hồng Ngọc sẽ tăng tổng cộng 30% cho <samp>minDamage</samp> và <samp>maxDamage</samp>.</li>
+<li><a href="../w/Ruby_Ring.html">Nhẫn Hồng Ngọc</a> và <a href="../w/Iridium_Band.html">Vòng Iridium</a> tăng <samp>minDamage</samp> và <samp>maxDamage</samp> thêm 10% cho mỗi chiếc nhẫn. Hiệu ứng này nhân dồn với mức tăng từ <a href="../w/Forge.html#Weapon_forging">rèn Hồng Ngọc</a><sup id="cite_ref-ringcrit_2-0" class="reference"><a href="#cite_note-ringcrit-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup>.</li>
+<li>Nhờ đó, công thức <samp>minDamage</samp> và <samp>maxDamage</samp> thực tế là <code>minDamage = weaponMinDamage × (100% + rubyForgeCount × 10%) × (100% + ringBonusPercent)</code>, trong đó <samp>ringBonusPercent</samp> là tổng các hiệu ứng nhẫn đang đeo giúp tăng Tấn Công theo phần trăm. Nếu anh/chị đeo hai chiếc nhẫn ghép từ <a href="../w/Iridium_Band.html">Vòng Iridium</a> và <a href="../w/Ruby_Ring.html">Nhẫn Hồng Ngọc</a>, <samp>ringBonusPercent</samp> sẽ là <samp>10% (Nhẫn Hồng Ngọc) + 10% (Vòng Iridium) + 10% (Nhẫn Hồng Ngọc) + 10% (Vòng Iridium) = 40%</samp>.</li></ul>
+<h3 id="Kiểm_tra_đòn_chí_mạng"><span id="Critical_Hit_Check"></span>Kiểm tra đòn chí mạng</h3>
+<ul><li>Hệ số chí mạng cơ bản là <code>3x</code></li>
+<li>Khi xảy ra đòn chí mạng, sát thương cơ bản được nhân với critMultiplier, tính theo công thức: <code>critMultiplier = 3 + (CritPower / 50) × (1 + CriticalPowerMultiplier)</code></li>
+<li><samp>CritPower</samp> là tổng chỉ số <a href="../w/Crit._Power.html">Sức Mạnh Chí Mạng</a> từ <a href="../w/Weapons.html">Vũ khí</a> và <a href="../w/Forge.html#Weapon_forging">rèn Ngọc Bích</a>.</li>
+<li><samp>CriticalPowerMultiplier</samp> là hiệu ứng từ các bùa lợi: <a href="../w/Forge.html#Enchantments">Phù phép bẩm sinh</a> và <a href="../w/Jade_Ring.html">Nhẫn Ngọc Bích</a></li></ul>
+<h3 id="Thưởng_chỉ_số_Tấn_công"><span id="Attack_Stat_Bonus"></span>Thưởng chỉ số Tấn công</h3>
+<ul><li>Chỉ số Tấn Công của người chơi (từ thức ăn, trang bị và <a href="../w/Forge.html#Enchantments">Phù phép bẩm sinh</a> +Tấn Công) cộng thêm: <code>+3 damage per Attack point</code></li></ul>
+<h3 id="Thưởng_nghề_nghiệp"><span id="Profession_Bonuses"></span>Thưởng nghề nghiệp</h3>
+<ul><li>Đấu Sĩ: +10% sát thương</li>
+<li>Kẻ Tàn Bạo: +15% sát thương</li>
+<li>Các mức tăng này được áp dụng theo phép nhân và cộng dồn với nhau, nên nếu kích hoạt cả Đấu Sĩ và Kẻ Tàn Bạo, mức tăng sát thương thực tế là <code>110% × 115% = 127%</code>.</li></ul>
+<h3 id="Nghề_Kẻ_Liều_Mạng"><span id="Desperado_Profession"></span>Nghề Kẻ Liều Mạng</h3>
+<ul><li>Nếu đòn đánh là chí mạng và người chơi có nghề <a href="../w/Skills.html">Kẻ Liều Mạng</a>, sát thương sẽ được nhân đôi.</li></ul>
+<h3 id="Phù_phép"><span id="Enchantments"></span>Phù phép</h3>
+<p>Nếu vũ khí được <a href="../w/Forge.html#Combat_enchantments">phù phép</a> Diệt Sâu Bọ hoặc Thập Tự Chinh và loại quái vật trúng đòn khớp với hiệu ứng phù phép, sát thương sẽ tăng thêm 50%.
+</p>
+<h3 id="Phòng_thủ_của_quái_vật"><span id="Monster_defense"></span>Phòng thủ của quái vật</h3>
+<p>Chỉ số phòng thủ của quái vật được trừ trực tiếp vào sát thương tung ra. Sát thương luôn tối thiểu là 1, kể cả sau khi đã trừ phòng thủ.
+</p>
+<h2 id="Tỉ_lệ_chí_mạng"><span id="Critical_hit_chance"></span>Tỉ lệ chí mạng</h2>
+<h3 id="Cách_tính"><span id="Calculation"></span>Cách tính</h3>
+<p>Tỉ lệ chí mạng được tính theo thứ tự sau:
+</p><p><b>Tính tỉ lệ chí mạng của vũ khí</b>
+</p><p>Từ phiên bản 1.5, <a href="../w/Forge.html#Weapon_forging">rèn Lam Ngọc</a> tăng tỉ lệ chí mạng của vũ khí thêm 4,6%<sup id="cite_ref-aquamarineenchantment_3-0" class="reference"><a href="#cite_note-aquamarineenchantment-3"><span class="cite-bracket">[</span>3<span class="cite-bracket">]</span></a></sup>.
+<code>CritChance = Base weapon crit. chance<sup id="cite_ref-weaponsxnb_4-0" class="reference"><a href="#cite_note-weaponsxnb-4"><span class="cite-bracket">[</span>4<span class="cite-bracket">]</span></a></sup> + (4.6% × number of Aquamarine forges)</code>
+</p><p>Nếu vũ khí thuộc loại <a href="../w/Weapons.html#Dagger">dao găm</a>, <code>CritChance = (CritChance + 0.5%) × 1.12</code><sup id="cite_ref-dagger_5-0" class="reference"><a href="#cite_note-dagger-5"><span class="cite-bracket">[</span>5<span class="cite-bracket">]</span></a></sup>
+</p><p><b>Áp dụng <a href="../w/Aquamarine_Ring.html">Nhẫn Lam Ngọc</a> và <a href="../w/Forge.html#Innate_enchantments">phù phép bẩm sinh</a></b>
+</p><p>Mỗi chiếc <a href="../w/Aquamarine_Ring.html">Nhẫn Lam Ngọc</a> đang đeo cộng thêm 10% thưởng.<sup id="cite_ref-ringcrit_2-1" class="reference"><a href="#cite_note-ringcrit-2"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup>
+Nếu vũ khí có <a href="../w/Forge.html#Innate_enchantments">phù phép bẩm sinh</a> "+X Tỉ Lệ Chí Mạng", mỗi cấp phù phép cộng thêm 2% thưởng (tối đa 6% ở cấp 3). (Chú giải hiển thị "+1 Tỉ Lệ Chí Mạng" cho phù phép cấp 1.)
+<code>CritChance = (CritChance × (1 + number of Aquamarine rings × 10% + Innate enchantment level × 2%)</code>
+</p><p><b>Áp dụng thưởng từ Phước Lành Của Răng Nanh</b>
+</p><p>Nếu hiệu ứng Phước Lành Của Răng Nanh từ <a href="../w/Statue_Of_Blessings.html">Tượng Ban Phước</a> đang kích hoạt, tỉ lệ chí mạng được cộng thẳng thêm 10%.
+<code>CritChance = CritChance + 10%</code>
+</p><p><b>Áp dụng nghề Trinh Sát</b>
+</p><p>Nếu người chơi có nghề Trinh Sát, tỉ lệ chí mạng tăng thêm 50%.<sup id="cite_ref-scoutcode_6-0" class="reference"><a href="#cite_note-scoutcode-6"><span class="cite-bracket">[</span>6<span class="cite-bracket">]</span></a></sup>
+<code>CritChance = CritChance × 150%</code>
+</p><p><b>Áp dụng May Mắn</b>
+</p><p>Tỉ lệ chí mạng tăng dựa trên chỉ số <a href="../w/Luck.html">May Mắn</a> của người chơi<sup id="cite_ref-luckcrit_7-0" class="reference"><a href="#cite_note-luckcrit-7"><span class="cite-bracket">[</span>7<span class="cite-bracket">]</span></a></sup>.
+<code>CritChance = LuckLevel * CritChance / 40</code>
+</p>
+<h3 id="Ví_dụ"><span id="Examples"></span>Ví dụ</h3>
+<p><b>Lối trang bị <a href="../w/Galaxy_Sword.html">Kiếm Thiên Hà</a></b>
+</p>
+<ul><li>Rèn Lam Ngọc x3</li>
+<li>Nhẫn Lam Ngọc x2</li>
+<li>Phước Lành Của Răng Nanh</li>
+<li>Nghề Trinh Sát</li>
+<li>2 May Mắn</li></ul>
+<p>Cách tính:
+</p>
+<ol><li>Tỉ lệ chí mạng của vũ khí: <code>2% + (4.6% × 3 (Aquamarine forging)) = 15.8%</code></li>
+<li>Nhẫn &amp; phù phép bẩm sinh: <code>15.8% × (1 + 10% × 2 (Aquamarine rings)) = 15.8% × 120% = 19.0%</code></li>
+<li>Phước Lành Của Răng Nanh: <code>19% + 10% = 29%</code></li>
+<li>Nghề Trinh Sát: <code>29% × 150% = 43.4%</code></li>
+<li>May Mắn: <code>43.4% + 2 (Luck) × 43.4% / 40 = 43.4% + 2.2 = 45.6%</code></li></ol>
+<h2 id="Sát_thương_chí_mạng"><span id="Critical_hit_damage"></span>Sát thương chí mạng</h2>
+<h3 id="Cách_tính_2"><span id="Calculation_2"></span>Cách tính</h3>
+<p>Đòn chí mạng gây thêm sát thương cho kẻ địch. Một âm thanh đặc biệt sẽ phát ra khi đánh trúng chí mạng và con số sát thương hiện lên sẽ lớn hơn. Đòn chí mạng nhân sát thương tung ra với một giá trị gọi là <samp>CritMultiplier</samp>. Hệ số chí mạng mặc định là <code>3x</code> với công thức như sau: <code>CritMultiplier = 3 + (Crit. Power (stat) / 50) × (1 + Crit. Power Bonus)</code> 
+</p><p>Nghề <a href="../w/Skills.html">Kẻ Liều Mạng</a> cũng ảnh hưởng đến sát thương của đòn chí mạng, nhân đôi sát thương sau khi đã cộng sát thương thưởng từ <a href="../w/Attack.html">Tấn Công</a>. (Nếu không có nghề này, chỉ số <a href="../w/Attack.html">Tấn Công</a> chỉ là mức cộng cố định và không được nhân theo thưởng chí mạng.)
+</p><p>Chỉ số <a href="../w/Crit._Power.html">Sức Mạnh Chí Mạng</a> có thể nhận được từ:
+</p>
+<ul><li><a href="../w/Weapons.html">Vũ khí</a></li>
+<li><a href="../w/Forge.html#Combat_enchantments">Phù phép Ngọc Bích</a>: +5 Sức Mạnh Chí Mạng mỗi lần phù phép</li></ul>
+<p>Thưởng Sức Mạnh Chí Mạng được tăng thêm nhờ:
+</p>
+<ul><li><a href="../w/Jade_Ring.html">Nhẫn Ngọc Bích</a>: +10% mỗi chiếc nhẫn</li>
+<li><a href="../w/Forge.html#Innate_enchantments">Phù phép bẩm sinh</a>: +50% mỗi cấp phù phép. Phù phép bẩm sinh Sức Mạnh Chí Mạng hiển thị +25 "Sức Mạnh Chí Mạng" mỗi cấp, vì vậy chú giải "+75 Sức Mạnh Chí Mạng" tương ứng cấp 3 và tăng Thưởng Sức Mạnh Chí Mạng thêm 150%.</li></ul>
+<h3 id="Ví_dụ_2"><span id="Example"></span>Ví dụ</h3>
+<ul><li>Đòn đánh thường bằng <a href="../w/Lava_Katana.html">Katana Dung Nham</a> gây 55-64 sát thương. Giả sử đòn đánh tung ra 60 sát thương.</li>
+<li>Katana Dung Nham có 25 Sức Mạnh Chí Mạng, nên <code>CritMultiplier = 3 + (25 / 50) = 3.5</code></li>
+<li>Nếu Katana Dung Nham được rèn với 3 viên Ngọc Bích, Sức Mạnh Chí Mạng sẽ tăng thêm 15, nâng tổng lên 40 (dù trong game hiển thị là +39 do sai số làm tròn).</li></ul>
+<p>Điều này có nghĩa sát thương sẽ là <code>CritMultiplier = 3 + ((25 + 15) / 50) = 3 + (40 / 50) = 3.8</code>.
+</p>
+<ul><li>Với 2 Nhẫn Ngọc Bích và phù phép bẩm sinh +75 Sức Mạnh Chí Mạng (cấp 3), Thưởng Sức Mạnh Chí Mạng sẽ bằng <code> (2 × 10% (Jade Ring)) + 150% (Innate enchantment) = 170% (1.7x)</code>,</li></ul>
+<p>tạo thành <code>CritMultiplier = 3.8 × (100% + 170%) or 3.8 × (1 + 1.7) = 3.8 × 2.7 = 10.26</code>.
+</p>
+<ul><li>Với bộ trang bị này, đòn đánh cơ bản 60 sát thương khi chí mạng sẽ gây <code>60 × 10.26 = 615.6</code> sát thương.</li>
+<li>Nghề <a href="../w/Skills.html">Kẻ Liều Mạng</a> nhân đôi sát thương thêm lần nữa (sau khi áp dụng chỉ số Tấn Công), nên sát thương cuối cùng sẽ là <code>615.6 × 2 = 1231.2</code>.</li></ul>
+<h2 id="Phòng_thủ_của_người_chơi"><span id="Player_defense"></span>Phòng thủ của người chơi</h2>
+<h3 id="Biên_độ_sát_thương"><span id="Damage_variance"></span>Biên độ sát thương</h3>
+<p>Sát thương của quái vật dao động ngẫu nhiên trong khoảng từ <samp>7/8</samp> đến sát dưới <samp>9/8</samp> sát thương cơ bản của <a href="../w/Monsters.html">quái vật</a><sup id="cite_ref-farmerdamage_8-0" class="reference"><a href="#cite_note-farmerdamage-8"><span class="cite-bracket">[</span>8<span class="cite-bracket">]</span></a></sup>. Công thức được biểu diễn như sau: <code>minDamage &lt;= actualDamage &lt; maxDamage</code>, trong đó <code>fluctuationDamage = int(monsterBaseDamage / 8)</code>, <code>minDamage = monsterBaseDamage - fluctuationDamage</code> và <code>maxDamage = monsterBaseDamage + fluctuationDamage</code>.
+</p><p>Ví dụ: Một con <a href="../w/Shadow_Brute.html">Du Côn Bóng Tối</a> có sát thương cơ bản là 18, nên <code>fluctationDamage = 18 / 8 = 2.25 =&gt; 2</code>, nghĩa là sát thương thực tế nằm trong khoảng từ <samp>16</samp> đến <samp>19</samp>, vì <samp>18 - 2 = 16</samp> và <samp>18 + 2 = 20</samp>, nhưng cận trên nhỏ hơn <samp>20</samp> (không lấy dấu bằng).
+</p>
+<h3 id="Xác_định_phòng_thủ_của_người_chơi"><span id="Determining_player_defense"></span>Xác định phòng thủ của người chơi</h3>
+<p>Phòng thủ áp dụng là tổng chỉ số <a href="../w/Defense.html">Phòng Thủ</a> của người chơi từ Ủng, <a href="../w/Weapons.html">Vũ khí</a>, <a href="../w/Rings.html">Nhẫn</a>, bùa lợi Thức ăn cộng thêm 1 nếu đã đọc <a href="../w/Jack_Be_Nimble~2c_Jack_Be_Thick.html">Jack Nhanh Nhẹn, Jack Vững Chắc</a><sup id="cite_ref-farmerdamage_8-1" class="reference"><a href="#cite_note-farmerdamage-8"><span class="cite-bracket">[</span>8<span class="cite-bracket">]</span></a></sup>.
+Nếu phòng thủ lớn hơn hoặc bằng một nửa sát thương thực tế nhận vào, phòng thủ sẽ bị giảm tối đa 20% <sup id="cite_ref-farmerdamage_8-2" class="reference"><a href="#cite_note-farmerdamage-8"><span class="cite-bracket">[</span>8<span class="cite-bracket">]</span></a></sup>. Điều này làm giảm nhẹ hiệu quả của chỉ số phòng thủ trong các tình huống sát thương thấp. Nếu <code>defense &gt;= damage / 2</code>, phòng thủ bị giảm ngẫu nhiên 0%, 10% hoặc 20% theo công thức sau: <code>defenseReduction = int(defense × reductionPercent)</code>, <code>defense = defense - defenseReduction</code>.
+</p><p>Ví dụ: Một con <a href="../w/Duggy.html">Sâu Đất</a> có sát thương cơ bản là 6. Nếu 6 sát thương gây lên người chơi có <a href="../w/Defense.html">Phòng Thủ</a> bằng 5, một nửa của 6 sát thương là 3. Vì <samp>5 (Phòng Thủ) &gt;= 3 (một nửa sát thương)</samp>, phòng thủ có thể bị giảm tới 20%. <code>5 (Defense) × 20% = 1</code>, nên trong trường hợp này phòng thủ thực tế của người chơi có thể bị giảm tối đa 1.
+</p>
+<h3 id="Áp_dụng_sát_thương"><span id="Damage_is_applied"></span>Áp dụng sát thương</h3>
+<p>Sát thương nhận vào được trừ đi theo chỉ số phòng thủ áp dụng, nhưng tối thiểu vẫn là <samp>1</samp><sup id="cite_ref-farmerdamage_8-3" class="reference"><a href="#cite_note-farmerdamage-8"><span class="cite-bracket">[</span>8<span class="cite-bracket">]</span></a></sup>. 
+</p><p>Ví dụ: 10 sát thương gây lên người chơi có 6 phòng thủ. Người chơi sẽ chịu 4 sát thương, vì <samp>10 - 6 = 4</samp>.
+</p>
+<h2 id="Tham_khảo"><span id="References"></span>Tham khảo</h2>
+<div class="mw-references-wrap"><ol class="references">
+<li id="cite_note-rubyenchantment-1"><span class="mw-cite-backlink"><a href="#cite_ref-rubyenchantment_1-0">↑</a></span> <span class="reference-text">See <samp>StardewValley::RubyEnchantment</samp>.</span>
+</li>
+<li id="cite_note-ringcrit-2"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-ringcrit_2-0">2.0</a></sup> <sup><a href="#cite_ref-ringcrit_2-1">2.1</a></sup></span> <span class="reference-text">See <samp>StardewValley::Tools::MeleeWeapon.DoDamage</samp> và <samp>StardewValley::Objects::Ring</samp>.</span>
+</li>
+<li id="cite_note-aquamarineenchantment-3"><span class="mw-cite-backlink"><a href="#cite_ref-aquamarineenchantment_3-0">↑</a></span> <span class="reference-text">See <samp>StardewValley::AquamarineEnchantment</samp>.</span>
+</li>
+<li id="cite_note-weaponsxnb-4"><span class="mw-cite-backlink"><a href="#cite_ref-weaponsxnb_4-0">↑</a></span> <span class="reference-text">Xem <samp>weapons.xnb</samp> trong dữ liệu game.</span>
+</li>
+<li id="cite_note-dagger-5"><span class="mw-cite-backlink"><a href="#cite_ref-dagger_5-0">↑</a></span> <span class="reference-text">Xem <samp>StardewValley::Tools::MeleeWeapon.DoDamage</samp>; loại vũ khí dao găm có mã là 1.</span>
+</li>
+<li id="cite_note-scoutcode-6"><span class="mw-cite-backlink"><a href="#cite_ref-scoutcode_6-0">↑</a></span> <span class="reference-text">See <samp>StardewValley::GameLocation.damageMonster</samp>.</span>
+</li>
+<li id="cite_note-luckcrit-7"><span class="mw-cite-backlink"><a href="#cite_ref-luckcrit_7-0">↑</a></span> <span class="reference-text">Xem <samp>StardewValley::GameLocation.damageMonster</samp>; công thức không thay đổi tỉ lệ chí mạng, nhưng cấp may mắn được cộng vào trong câu lệnh if để kiểm tra chí mạng.</span>
+</li>
+<li id="cite_note-farmerdamage-8"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-farmerdamage_8-0">8.0</a></sup> <sup><a href="#cite_ref-farmerdamage_8-1">8.1</a></sup> <sup><a href="#cite_ref-farmerdamage_8-2">8.2</a></sup> <sup><a href="#cite_ref-farmerdamage_8-3">8.3</a></sup></span> <span class="reference-text">See <samp>StardewValley::StardewValley::Farmer.takeDamage()</samp>.</span>
+</li>
+</ol></div>
+</div>
+  </article>
+</main>
+<footer class="foot">
+  <p>Nội dung dựa trên <a href="https://stardewvalleywiki.com/" rel="noopener">Stardew Valley Wiki</a> (<a href="https://stardewvalleywiki.com/Combat/Mechanics" rel="noopener">bài gốc</a>), cấp phép <a href="https://creativecommons.org/licenses/by-nc-sa/3.0/" rel="noopener">CC BY-NC-SA 3.0</a>. Bản Việt hóa do cộng đồng AowVN thực hiện, cùng giấy phép, phi lợi nhuận.</p>
+  <p>Stardew Valley là sản phẩm của ConcernedApe. Đây là dự án cộng đồng, không phải trang chính thức.</p>
+</footer>
+<nav class="tabs-m" aria-label="Điều hướng nhanh">
+  <a href="../index.html"><b>⌂</b>Trang chủ</a>
+  <a href="../tim-kiem.html"><b>⌕</b>Tìm kiếm</a>
+  <a href="../tat-ca.html"><b>≡</b>Tất cả</a>
+  <button type="button" class="toc-open" hidden><b>☰</b>Mục lục</button>
+  <a href="../tai-ve.html"><b>⇩</b>Tải về</a>
+</nav>
+<script src="../assets/site.js?v=aed96ec063" data-root="../" data-ver="aed96ec063" defer></script>
+</body>
+</html>
